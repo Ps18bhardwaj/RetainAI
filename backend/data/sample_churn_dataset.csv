@@ -1,0 +1,1001 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,support_tickets,usage_frequency,Churn
+1000-TELCO,Female,0,No,Yes,57,Yes,No phone service,No,Yes,No,No,Yes,No internet service,No,Month-to-month,Yes,Electronic check,74.58,4233.52,1,Medium,No
+1001-TELCO,Male,0,No,Yes,72,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,No internet service,Two year,Yes,Electronic check,110.18,7962.83,2,High,No
+1002-TELCO,Female,0,No,No,7,Yes,No,No,No,No,Yes,No internet service,No internet service,No,One year,No,Bank transfer (automatic),86.03,573.27,1,Medium,No
+1003-TELCO,Female,0,No,Yes,56,Yes,No,Fiber optic,Yes,Yes,No internet service,Yes,No,Yes,One year,Yes,Mailed check,58.83,3299.04,2,Medium,No
+1004-TELCO,Female,0,Yes,Yes,67,Yes,No phone service,DSL,No,No internet service,No,No,No internet service,No,Two year,Yes,Mailed check,104.92,6997.62,1,Medium,No
+1005-TELCO,Male,0,Yes,No,16,Yes,No,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Mailed check,36.45,567.94,2,Low,Yes
+1006-TELCO,Female,1,No,No,51,Yes,No phone service,DSL,No internet service,No,No internet service,No,No,Yes,Month-to-month,Yes,Electronic check,72.95,3763.59,1,High,No
+1007-TELCO,Female,0,Yes,No,72,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,No,Bank transfer (automatic),113.78,8156.77,1,High,No
+1008-TELCO,Female,1,No,Yes,12,Yes,No phone service,DSL,No internet service,Yes,No internet service,Yes,Yes,Yes,Two year,Yes,Electronic check,81.1,986.44,1,Low,No
+1009-TELCO,Male,0,Yes,No,53,Yes,Yes,No,No,No internet service,Yes,No,No,Yes,Two year,No,Credit card (automatic),100.36,5328.38,1,Medium,No
+1010-TELCO,Female,0,No,Yes,5,Yes,No phone service,DSL,Yes,No internet service,No,No,No,Yes,Two year,No,Credit card (automatic),83.93,381.72,1,Medium,Yes
+1011-TELCO,Female,0,No,Yes,27,Yes,No,DSL,Yes,Yes,No internet service,No internet service,No internet service,Yes,Month-to-month,No,Credit card (automatic),102.61,2753.07,1,High,Yes
+1012-TELCO,Female,1,Yes,No,12,Yes,No phone service,No,No,Yes,No,No internet service,Yes,No internet service,Two year,No,Bank transfer (automatic),113.17,1364.34,2,Medium,No
+1013-TELCO,Female,1,Yes,Yes,17,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),45.68,745.28,2,Low,No
+1014-TELCO,Male,0,No,No,6,Yes,Yes,Fiber optic,Yes,No internet service,No,No internet service,No,No internet service,Two year,Yes,Bank transfer (automatic),35.3,241.86,1,Medium,No
+1015-TELCO,Female,0,No,No,5,Yes,No phone service,Fiber optic,No,No internet service,No,No,No internet service,Yes,Month-to-month,No,Electronic check,66.89,381.67,0,High,Yes
+1016-TELCO,Male,0,Yes,No,57,Yes,No,No,Yes,No internet service,Yes,No internet service,No internet service,No,One year,No,Electronic check,88.79,5032.51,3,Low,No
+1017-TELCO,Male,0,Yes,No,28,No,Yes,No,Yes,Yes,No,Yes,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),41.08,1118.93,2,Medium,No
+1018-TELCO,Male,1,No,Yes,69,Yes,Yes,No,No,No internet service,No,No internet service,No internet service,No,Month-to-month,No,Electronic check,18.66,1283.03,3,Low,Yes
+1019-TELCO,Female,0,Yes,No,59,Yes,No phone service,DSL,No internet service,No,No,Yes,No,No internet service,Month-to-month,Yes,Electronic check,52.71,3134.67,0,High,No
+1020-TELCO,Male,0,No,No,33,Yes,Yes,No,No,Yes,No internet service,Yes,No internet service,No,Two year,Yes,Bank transfer (automatic),115.62,3793.62,3,Low,No
+1021-TELCO,Female,0,No,No,62,Yes,No,Fiber optic,Yes,No internet service,No,No internet service,Yes,Yes,Two year,No,Credit card (automatic),88.09,5413.57,2,High,No
+1022-TELCO,Male,1,No,No,50,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),58.58,2933.12,2,Medium,Yes
+1023-TELCO,Male,1,No,Yes,19,Yes,Yes,DSL,Yes,No,No internet service,Yes,No,No,One year,Yes,Mailed check,37.6,760.06,1,Medium,No
+1024-TELCO,Male,0,Yes,No,69,Yes,No,Fiber optic,Yes,No,No internet service,Yes,No internet service,No internet service,One year,No,Electronic check,54.04,3717.89,2,High,No
+1025-TELCO,Male,0,Yes,Yes,66,Yes,Yes,No,No,Yes,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),35.32,2323.13,3,High,Yes
+1026-TELCO,Male,0,Yes,No,47,No,Yes,No,Yes,Yes,No,No,No internet service,No,Month-to-month,Yes,Electronic check,28.93,1406.6,1,Medium,No
+1027-TELCO,Male,0,Yes,No,39,Yes,Yes,Fiber optic,No internet service,No,No internet service,No,No internet service,No internet service,Two year,No,Credit card (automatic),109.38,4285.28,0,Low,No
+1028-TELCO,Male,0,Yes,Yes,68,Yes,Yes,DSL,Yes,Yes,No internet service,No internet service,No,No,One year,No,Electronic check,118.51,8080.6,1,Medium,No
+1029-TELCO,Male,1,Yes,No,33,Yes,No,Fiber optic,No,No,No internet service,No,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),34.74,1152.69,4,Medium,Yes
+1030-TELCO,Female,0,Yes,Yes,13,Yes,Yes,No,No internet service,No,No,No internet service,No,No,One year,Yes,Credit card (automatic),23.73,355.95,5,Medium,No
+1031-TELCO,Female,1,No,No,54,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Credit card (automatic),51.39,2793.95,3,Medium,Yes
+1032-TELCO,Male,1,Yes,No,7,Yes,Yes,Fiber optic,Yes,Yes,Yes,No internet service,No internet service,No,Month-to-month,No,Credit card (automatic),64.65,492.05,2,Low,Yes
+1033-TELCO,Male,0,Yes,No,14,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,38.83,563.56,1,Medium,No
+1034-TELCO,Male,0,No,No,19,Yes,Yes,Fiber optic,Yes,No internet service,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),48.54,945.77,1,Medium,Yes
+1035-TELCO,Female,1,Yes,No,54,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No internet service,One year,No,Bank transfer (automatic),38.44,2054.8,2,Low,No
+1036-TELCO,Male,1,Yes,Yes,20,Yes,No,No,No,Yes,No internet service,No internet service,No,No internet service,Two year,No,Credit card (automatic),96.06,1901.55,1,Medium,No
+1037-TELCO,Female,0,No,Yes,29,Yes,No,Fiber optic,No,No internet service,No internet service,Yes,No internet service,No,Month-to-month,Yes,Electronic check,89.86,2634.24,0,Medium,Yes
+1038-TELCO,Female,0,Yes,Yes,24,Yes,No,DSL,Yes,No internet service,No internet service,Yes,No internet service,Yes,Month-to-month,No,Credit card (automatic),82.06,1949.11,0,Medium,Yes
+1039-TELCO,Female,0,Yes,Yes,63,Yes,No phone service,Fiber optic,No internet service,Yes,Yes,Yes,No,Yes,One year,Yes,Mailed check,57.17,3607.99,2,Low,No
+1040-TELCO,Female,1,Yes,No,57,Yes,Yes,DSL,Yes,No internet service,No,No internet service,Yes,Yes,Two year,Yes,Credit card (automatic),109.61,6222.71,0,Medium,No
+1041-TELCO,Female,0,No,No,8,Yes,Yes,No,No internet service,No,No internet service,No internet service,No,Yes,One year,Yes,Bank transfer (automatic),115.69,957.22,2,Medium,No
+1042-TELCO,Male,0,Yes,No,62,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,No,Yes,Two year,Yes,Credit card (automatic),35.7,2174.45,2,Medium,No
+1043-TELCO,Male,0,Yes,Yes,29,Yes,No phone service,Fiber optic,No,No,Yes,Yes,No internet service,Yes,Month-to-month,No,Electronic check,40.66,1212.08,1,High,Yes
+1044-TELCO,Male,0,No,No,17,No,Yes,Fiber optic,No internet service,No,No,No,Yes,No,One year,Yes,Bank transfer (automatic),71.08,1218.63,0,Medium,No
+1045-TELCO,Male,0,Yes,No,66,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No internet service,Month-to-month,Yes,Electronic check,27.42,1778.41,0,Low,Yes
+1046-TELCO,Male,0,No,Yes,6,Yes,Yes,Fiber optic,No,No internet service,No internet service,Yes,Yes,No internet service,Month-to-month,No,Credit card (automatic),62.11,376.86,2,Medium,Yes
+1047-TELCO,Female,0,No,No,58,Yes,Yes,Fiber optic,No,No,Yes,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),76.72,4428.01,2,High,Yes
+1048-TELCO,Male,0,Yes,No,69,Yes,No,DSL,No,No,No internet service,No internet service,No,No internet service,Month-to-month,No,Mailed check,70.72,4862.03,0,Low,No
+1049-TELCO,Male,0,No,Yes,28,Yes,No,DSL,No,No internet service,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),51.51,1427.43,2,High,No
+1050-TELCO,Female,0,No,No,62,Yes,Yes,DSL,Yes,No,Yes,Yes,No internet service,Yes,Two year,Yes,Electronic check,72.77,4468.07,1,Medium,No
+1051-TELCO,Male,1,Yes,No,41,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),114.61,4747.61,1,High,Yes
+1052-TELCO,Female,0,No,Yes,69,Yes,No,DSL,Yes,Yes,No internet service,No,No internet service,Yes,Month-to-month,Yes,Mailed check,38.95,2640.7,2,Medium,No
+1053-TELCO,Male,0,No,No,41,Yes,Yes,Fiber optic,Yes,No,No internet service,No internet service,No internet service,Yes,Month-to-month,Yes,Mailed check,84.06,3462.71,2,Medium,Yes
+1054-TELCO,Female,1,Yes,No,49,No,Yes,No,Yes,No,No internet service,No,Yes,No internet service,Month-to-month,Yes,Mailed check,22.61,1095.01,1,High,No
+1055-TELCO,Male,0,Yes,No,49,Yes,No,No,No,No internet service,Yes,No,No internet service,No,One year,Yes,Mailed check,24.92,1235.68,1,Medium,No
+1056-TELCO,Male,0,Yes,No,71,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,No internet service,No,No internet service,Two year,Yes,Electronic check,73.71,5219.03,2,Low,No
+1057-TELCO,Female,0,No,No,3,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,No,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),28.8,103.78,0,Medium,Yes
+1058-TELCO,Female,0,Yes,No,10,Yes,No phone service,DSL,Yes,No internet service,No internet service,Yes,No,No internet service,One year,Yes,Credit card (automatic),20.5,227.92,3,Low,No
+1059-TELCO,Female,0,No,No,35,Yes,No,Fiber optic,No,No,Yes,No,No,No internet service,Two year,No,Mailed check,35.49,1261.21,3,High,No
+1060-TELCO,Female,0,No,Yes,2,Yes,No phone service,No,No internet service,Yes,Yes,No internet service,No internet service,No,Month-to-month,Yes,Credit card (automatic),75.02,111.44,1,Medium,Yes
+1061-TELCO,Female,0,No,No,24,Yes,No phone service,DSL,No internet service,Yes,No internet service,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),88.94,2150.25,4,High,Yes
+1062-TELCO,Female,0,No,No,38,Yes,No phone service,Fiber optic,No internet service,Yes,No internet service,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),38.6,1444.8,0,High,Yes
+1063-TELCO,Female,0,No,No,22,Yes,Yes,No,No internet service,Yes,No internet service,Yes,No,Yes,One year,No,Credit card (automatic),85.41,1831.9,0,Low,No
+1064-TELCO,Female,0,No,Yes,26,Yes,Yes,No,Yes,No internet service,No internet service,Yes,No internet service,No internet service,One year,No,Credit card (automatic),36.59,942.82,3,Medium,No
+1065-TELCO,Male,0,No,No,43,Yes,No phone service,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,79.9,3429.05,3,High,Yes
+1066-TELCO,Male,0,Yes,Yes,55,Yes,No phone service,Fiber optic,No internet service,No,No internet service,No,No internet service,No,Month-to-month,No,Credit card (automatic),59.65,3277.47,1,Medium,Yes
+1067-TELCO,Female,0,Yes,Yes,39,Yes,No phone service,DSL,No internet service,No,No internet service,No internet service,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),83.96,3294.92,2,High,Yes
+1068-TELCO,Male,1,No,Yes,29,Yes,Yes,DSL,No,No internet service,No internet service,No internet service,No internet service,Yes,Two year,Yes,Credit card (automatic),118.25,3410.13,4,Medium,No
+1069-TELCO,Male,0,No,No,20,Yes,No phone service,No,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),112.5,2231.53,0,Low,Yes
+1070-TELCO,Male,0,Yes,No,41,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.68,721.94,1,High,No
+1071-TELCO,Male,0,No,No,54,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),107.24,5809.64,1,Low,No
+1072-TELCO,Female,0,Yes,Yes,20,Yes,No,DSL,Yes,Yes,Yes,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),24.93,505.38,0,Low,No
+1073-TELCO,Male,0,Yes,No,19,Yes,Yes,No,Yes,No internet service,Yes,No internet service,No internet service,No,One year,No,Credit card (automatic),114.03,2151.51,1,Medium,No
+1074-TELCO,Female,1,Yes,No,66,Yes,No,Fiber optic,Yes,No,Yes,No internet service,Yes,No,Two year,No,Mailed check,46.57,3094.14,4,High,No
+1075-TELCO,Male,1,No,No,30,Yes,No,DSL,No internet service,Yes,No,No internet service,Yes,No,Month-to-month,Yes,Electronic check,56.64,1702.94,4,Medium,Yes
+1076-TELCO,Male,0,No,Yes,53,No,No,Fiber optic,No internet service,Yes,No internet service,No,No,Yes,Two year,No,Credit card (automatic),27.46,1452.3,2,Medium,No
+1077-TELCO,Male,1,Yes,No,34,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),29.53,1005.15,0,Medium,No
+1078-TELCO,Female,0,Yes,No,22,Yes,No,Fiber optic,Yes,No internet service,No internet service,Yes,No,No,Month-to-month,Yes,Electronic check,91.29,2022.01,1,Medium,Yes
+1079-TELCO,Male,0,Yes,No,67,Yes,Yes,Fiber optic,No,No internet service,Yes,Yes,No,No,Two year,Yes,Electronic check,113.16,7597.72,0,Medium,No
+1080-TELCO,Female,0,Yes,Yes,6,Yes,No phone service,DSL,No,No,No,No internet service,Yes,No internet service,Two year,Yes,Electronic check,79.63,456.68,0,Low,No
+1081-TELCO,Male,1,Yes,Yes,27,Yes,No,DSL,No,Yes,Yes,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),90.19,2399.2,1,Medium,No
+1082-TELCO,Female,0,No,No,10,No,Yes,DSL,No internet service,No,No internet service,No internet service,No internet service,No,One year,No,Mailed check,94.83,913.96,2,High,No
+1083-TELCO,Male,0,Yes,No,48,Yes,No,DSL,No,No,No internet service,No internet service,No internet service,No,Two year,Yes,Mailed check,44.66,2157.62,2,Medium,No
+1084-TELCO,Female,0,No,No,70,Yes,No phone service,Fiber optic,No internet service,Yes,No,No internet service,No,No internet service,Two year,Yes,Credit card (automatic),22.8,1633.29,5,Low,No
+1085-TELCO,Female,0,Yes,No,59,Yes,Yes,No,No internet service,No,No internet service,No,Yes,No,Two year,Yes,Bank transfer (automatic),18.44,1078.91,5,High,No
+1086-TELCO,Male,0,No,Yes,59,Yes,Yes,DSL,No internet service,No internet service,No internet service,No internet service,Yes,No,One year,Yes,Bank transfer (automatic),53.49,3122.86,3,Medium,No
+1087-TELCO,Female,0,No,No,2,Yes,Yes,DSL,No internet service,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),42.52,110.7,2,High,Yes
+1088-TELCO,Male,0,No,No,29,Yes,No phone service,Fiber optic,No,Yes,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),24.51,744.04,3,Low,No
+1089-TELCO,Male,0,No,No,68,Yes,No phone service,No,Yes,No internet service,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,36.29,2505.78,1,Low,No
+1090-TELCO,Male,0,No,No,65,Yes,No phone service,DSL,Yes,No internet service,No,No internet service,Yes,Yes,Month-to-month,No,Credit card (automatic),30.76,2010.08,1,Medium,No
+1091-TELCO,Male,0,No,No,26,Yes,Yes,DSL,Yes,No,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,110.2,2901.27,3,Medium,Yes
+1092-TELCO,Male,0,Yes,Yes,10,Yes,No phone service,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,32.35,275.04,2,Medium,No
+1093-TELCO,Male,0,No,No,53,Yes,No,DSL,Yes,No internet service,No internet service,Yes,No,No,Month-to-month,No,Credit card (automatic),72.28,3791.56,0,Medium,No
+1094-TELCO,Male,1,Yes,Yes,59,Yes,No phone service,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,77.86,4553.0,0,Low,No
+1095-TELCO,Male,0,No,No,22,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No internet service,Two year,No,Electronic check,72.87,1624.4,1,Medium,No
+1096-TELCO,Male,0,No,No,51,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,28.21,1395.67,1,Medium,Yes
+1097-TELCO,Male,0,Yes,No,48,Yes,No phone service,Fiber optic,Yes,No,No internet service,Yes,Yes,No,One year,No,Credit card (automatic),50.29,2413.56,3,Medium,No
+1098-TELCO,Male,0,No,No,21,Yes,No,Fiber optic,Yes,No internet service,Yes,No internet service,No,No,Month-to-month,Yes,Mailed check,23.4,488.67,1,Medium,Yes
+1099-TELCO,Female,0,Yes,No,22,Yes,No,Fiber optic,Yes,No,No internet service,No internet service,No,No,Month-to-month,Yes,Electronic check,58.01,1257.29,2,Medium,Yes
+1100-TELCO,Female,0,Yes,No,30,Yes,Yes,DSL,No internet service,No,No,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),37.2,1153.04,2,Medium,No
+1101-TELCO,Male,0,Yes,No,25,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,One year,No,Electronic check,74.69,1834.29,3,Medium,No
+1102-TELCO,Male,0,Yes,Yes,28,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),87.88,2445.89,1,Medium,Yes
+1103-TELCO,Male,0,No,No,65,Yes,Yes,DSL,No,No,No internet service,No,Yes,No internet service,Two year,Yes,Credit card (automatic),71.73,4689.87,1,Low,No
+1104-TELCO,Male,0,No,No,45,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No internet service,No,No,Month-to-month,Yes,Electronic check,61.89,2738.09,0,Medium,Yes
+1105-TELCO,Male,0,Yes,No,68,Yes,Yes,No,No,Yes,Yes,No,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),57.18,3905.54,2,High,No
+1106-TELCO,Male,0,No,No,7,Yes,No,No,No,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic),102.84,751.52,0,Medium,Yes
+1107-TELCO,Male,0,No,No,49,Yes,No,Fiber optic,No internet service,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,40.3,2017.93,3,Low,Yes
+1108-TELCO,Male,0,Yes,Yes,9,Yes,No,DSL,No,No internet service,No,No,Yes,No,One year,Yes,Mailed check,92.04,865.99,1,High,Yes
+1109-TELCO,Female,0,No,No,36,Yes,Yes,DSL,Yes,Yes,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,94.38,3379.62,0,Medium,No
+1110-TELCO,Male,0,Yes,Yes,1,Yes,No phone service,No,No,No,No internet service,No internet service,No,No,One year,No,Credit card (automatic),60.38,69.02,3,Low,No
+1111-TELCO,Female,0,Yes,Yes,10,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),48.13,439.03,3,Medium,Yes
+1112-TELCO,Male,0,No,Yes,36,Yes,No phone service,Fiber optic,No,No,No,Yes,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),65.54,2335.23,2,Medium,Yes
+1113-TELCO,Male,0,No,No,46,Yes,Yes,Fiber optic,No internet service,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),27.62,1229.94,0,Medium,Yes
+1114-TELCO,Female,1,No,No,32,Yes,No,Fiber optic,No,No internet service,Yes,Yes,No,No internet service,Two year,Yes,Mailed check,22.87,713.36,0,Medium,No
+1115-TELCO,Male,1,Yes,Yes,32,Yes,No phone service,No,No,Yes,Yes,No internet service,No,No internet service,Month-to-month,Yes,Credit card (automatic),29.47,980.56,1,Medium,No
+1116-TELCO,Female,0,Yes,No,6,Yes,No,DSL,No internet service,Yes,Yes,No internet service,No internet service,Yes,One year,Yes,Mailed check,37.06,207.08,2,Low,No
+1117-TELCO,Male,0,No,No,48,Yes,No,Fiber optic,No internet service,No internet service,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),68.92,3314.35,1,Medium,Yes
+1118-TELCO,Male,0,No,Yes,38,Yes,No,No,No internet service,Yes,Yes,Yes,Yes,No internet service,Month-to-month,Yes,Electronic check,103.59,3929.76,2,Medium,Yes
+1119-TELCO,Female,0,No,No,17,Yes,No phone service,DSL,No internet service,No,No,Yes,No internet service,No,Month-to-month,Yes,Mailed check,41.93,708.7,0,Medium,No
+1120-TELCO,Male,0,No,No,27,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No internet service,Month-to-month,No,Electronic check,112.23,3077.17,4,Low,Yes
+1121-TELCO,Female,0,Yes,No,54,No,No,DSL,Yes,Yes,No,No,No internet service,No,One year,Yes,Electronic check,114.22,6147.5,2,Low,No
+1122-TELCO,Male,0,No,No,50,Yes,Yes,No,No,Yes,No internet service,No internet service,No internet service,Yes,Month-to-month,No,Electronic check,114.62,5743.73,3,Medium,Yes
+1123-TELCO,Female,0,Yes,No,35,Yes,Yes,DSL,Yes,No internet service,No internet service,No,Yes,No,One year,Yes,Electronic check,102.43,3577.06,1,High,No
+1124-TELCO,Female,0,Yes,No,25,Yes,No phone service,Fiber optic,No,Yes,Yes,No,No,No internet service,Month-to-month,Yes,Mailed check,54.81,1326.36,1,Medium,Yes
+1125-TELCO,Male,0,No,No,28,Yes,No phone service,DSL,Yes,Yes,No,No,No,No internet service,Two year,No,Bank transfer (automatic),25.55,714.33,2,Medium,No
+1126-TELCO,Male,0,No,No,15,Yes,Yes,Fiber optic,No internet service,No,No internet service,No,No,No internet service,Month-to-month,No,Credit card (automatic),75.42,1162.63,2,Low,Yes
+1127-TELCO,Female,0,No,Yes,4,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,No,No internet service,Two year,Yes,Mailed check,74.4,257.48,3,Medium,No
+1128-TELCO,Male,0,Yes,No,27,Yes,No phone service,DSL,Yes,Yes,No,Yes,Yes,No internet service,Two year,Yes,Bank transfer (automatic),103.67,2756.05,0,Low,No
+1129-TELCO,Male,0,No,No,26,Yes,No,Fiber optic,Yes,Yes,No internet service,No internet service,No internet service,No,Two year,Yes,Credit card (automatic),118.35,3042.46,1,High,No
+1130-TELCO,Male,0,No,Yes,19,Yes,No,No,No,Yes,No internet service,No,No internet service,No internet service,Month-to-month,No,Electronic check,69.32,1343.52,2,Medium,No
+1131-TELCO,Female,1,Yes,Yes,17,Yes,No,DSL,No,No,No,Yes,Yes,Yes,One year,No,Credit card (automatic),52.94,922.38,1,High,No
+1132-TELCO,Female,0,No,No,43,Yes,Yes,DSL,No,No,No internet service,Yes,No,No internet service,Month-to-month,Yes,Credit card (automatic),36.93,1594.49,2,Medium,No
+1133-TELCO,Female,0,Yes,No,41,No,No,Fiber optic,No internet service,No internet service,No,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),18.73,764.75,2,High,Yes
+1134-TELCO,Female,0,No,No,42,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),69.42,2954.47,1,Medium,Yes
+1135-TELCO,Female,0,Yes,No,50,Yes,Yes,No,No internet service,No internet service,No,Yes,Yes,No internet service,Month-to-month,Yes,Electronic check,74.08,3730.67,1,Low,No
+1136-TELCO,Female,0,No,Yes,40,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,No,No,Two year,Yes,Mailed check,101.16,4077.59,1,High,No
+1137-TELCO,Female,0,No,No,39,Yes,No,Fiber optic,No,Yes,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Mailed check,68.96,2720.77,1,Medium,Yes
+1138-TELCO,Female,0,Yes,Yes,23,Yes,No,DSL,No internet service,No,No,No,No internet service,No,One year,No,Bank transfer (automatic),110.36,2552.55,4,High,No
+1139-TELCO,Female,0,Yes,No,52,Yes,No,DSL,No internet service,No,No internet service,No,No internet service,No internet service,One year,No,Electronic check,81.37,4227.04,2,Low,No
+1140-TELCO,Male,0,No,No,47,Yes,Yes,Fiber optic,No internet service,Yes,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,102.7,4863.37,3,Medium,Yes
+1141-TELCO,Female,0,Yes,No,63,Yes,No,Fiber optic,No internet service,Yes,No,Yes,No internet service,No internet service,One year,Yes,Credit card (automatic),33.15,2131.05,0,Medium,No
+1142-TELCO,Male,0,Yes,No,69,Yes,No,Fiber optic,Yes,No,No internet service,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),104.21,7142.87,1,Low,Yes
+1143-TELCO,Male,0,Yes,No,43,Yes,Yes,DSL,No,Yes,Yes,No internet service,No internet service,Yes,One year,No,Electronic check,86.1,3657.46,1,Medium,No
+1144-TELCO,Male,0,Yes,No,48,Yes,No phone service,Fiber optic,No,Yes,No internet service,No internet service,No,No,Month-to-month,Yes,Electronic check,35.36,1743.15,1,Medium,Yes
+1145-TELCO,Female,1,No,No,34,Yes,No phone service,Fiber optic,No internet service,Yes,Yes,No,No internet service,No internet service,Two year,No,Electronic check,37.32,1246.6,2,Low,No
+1146-TELCO,Female,0,No,No,40,Yes,Yes,No,Yes,No,Yes,No internet service,No,Yes,One year,Yes,Mailed check,111.36,4491.74,1,Low,No
+1147-TELCO,Female,0,Yes,No,61,Yes,No phone service,DSL,No,No internet service,No internet service,No,No,No,Two year,Yes,Mailed check,21.49,1299.77,1,Medium,No
+1148-TELCO,Female,0,Yes,No,50,Yes,Yes,DSL,No,No internet service,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,64.73,3198.41,1,Low,No
+1149-TELCO,Male,0,Yes,No,67,Yes,No,Fiber optic,No internet service,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),49.75,3291.29,2,Medium,Yes
+1150-TELCO,Female,0,Yes,No,62,No,No,Fiber optic,No internet service,No,No,Yes,No internet service,No,Month-to-month,No,Credit card (automatic),85.09,5241.23,0,Low,Yes
+1151-TELCO,Female,0,No,Yes,58,Yes,No phone service,DSL,No,Yes,Yes,No,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),102.63,5927.53,2,Medium,Yes
+1152-TELCO,Female,0,No,No,33,Yes,No,No,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,54.47,1796.36,2,High,No
+1153-TELCO,Female,0,Yes,No,16,Yes,No phone service,DSL,Yes,Yes,No internet service,No,Yes,Yes,One year,Yes,Mailed check,61.15,998.55,2,Medium,No
+1154-TELCO,Female,0,Yes,Yes,48,Yes,No phone service,No,No,No,No,No internet service,No,Yes,Month-to-month,No,Electronic check,116.93,5661.28,4,Medium,Yes
+1155-TELCO,Male,0,Yes,Yes,10,Yes,No,DSL,No,No,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Electronic check,97.03,964.45,1,Medium,Yes
+1156-TELCO,Female,0,No,Yes,38,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),108.42,4121.78,2,High,No
+1157-TELCO,Male,0,Yes,No,19,Yes,No phone service,No,No,Yes,No,No internet service,No,No internet service,One year,Yes,Electronic check,62.35,1186.83,1,Low,No
+1158-TELCO,Female,0,No,No,36,Yes,No,DSL,No internet service,No internet service,No internet service,No,No,No,Month-to-month,Yes,Credit card (automatic),41.77,1507.66,3,Medium,Yes
+1159-TELCO,Male,0,Yes,No,59,Yes,Yes,No,No,No internet service,Yes,No internet service,No,Yes,Month-to-month,Yes,Mailed check,59.64,3520.53,1,Medium,No
+1160-TELCO,Female,0,No,No,63,No,No,Fiber optic,No,No,No,No internet service,No internet service,No,Month-to-month,No,Mailed check,90.22,5634.74,4,Medium,Yes
+1161-TELCO,Female,1,Yes,No,46,Yes,No,No,No,Yes,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,29.25,1295.67,0,High,No
+1162-TELCO,Male,0,No,No,3,Yes,Yes,Fiber optic,Yes,No,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),45.43,96.06,2,High,No
+1163-TELCO,Male,0,Yes,No,65,Yes,No,DSL,No internet service,No,No,No,Yes,No internet service,Month-to-month,No,Credit card (automatic),22.94,1451.26,0,High,No
+1164-TELCO,Male,0,Yes,No,8,Yes,No,DSL,Yes,No,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),61.7,514.09,2,Medium,No
+1165-TELCO,Female,0,Yes,No,51,Yes,No phone service,DSL,No,Yes,No internet service,Yes,No internet service,No,One year,Yes,Mailed check,101.41,5142.4,2,Low,No
+1166-TELCO,Male,0,No,No,6,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),20.73,163.85,0,High,No
+1167-TELCO,Female,0,Yes,Yes,39,Yes,No,DSL,No internet service,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),86.12,3401.54,3,Medium,Yes
+1168-TELCO,Female,0,No,No,60,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,111.97,6765.79,4,Low,Yes
+1169-TELCO,Male,0,No,No,28,Yes,No phone service,Fiber optic,Yes,No,Yes,Yes,Yes,No internet service,One year,No,Bank transfer (automatic),42.06,1221.59,1,Medium,No
+1170-TELCO,Male,0,Yes,No,54,Yes,No phone service,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),87.96,4727.03,2,Medium,Yes
+1171-TELCO,Female,1,Yes,Yes,37,Yes,No phone service,DSL,No internet service,Yes,Yes,No,Yes,No internet service,Month-to-month,No,Electronic check,116.25,4302.23,2,Medium,Yes
+1172-TELCO,Female,0,Yes,Yes,9,Yes,No,DSL,Yes,No internet service,No,Yes,No,No,Month-to-month,Yes,Electronic check,114.96,1002.19,0,High,Yes
+1173-TELCO,Male,0,No,No,56,Yes,No phone service,Fiber optic,No internet service,No,Yes,No internet service,No,Yes,Month-to-month,Yes,Credit card (automatic),41.86,2374.78,1,Low,Yes
+1174-TELCO,Male,0,Yes,Yes,59,Yes,Yes,DSL,No,No internet service,No internet service,Yes,No,No,One year,Yes,Bank transfer (automatic),28.33,1710.31,1,Low,No
+1175-TELCO,Male,1,No,No,2,Yes,No phone service,DSL,No,No internet service,No,No,No,No internet service,Month-to-month,Yes,Mailed check,33.15,101.43,3,Medium,Yes
+1176-TELCO,Female,0,No,Yes,61,Yes,Yes,DSL,Yes,No,No internet service,Yes,No internet service,No,Month-to-month,No,Bank transfer (automatic),88.8,5410.14,0,Medium,Yes
+1177-TELCO,Female,0,Yes,No,58,Yes,No phone service,No,No,No,Yes,No internet service,Yes,No internet service,Month-to-month,No,Credit card (automatic),91.19,5314.89,3,Low,Yes
+1178-TELCO,Female,1,Yes,No,60,Yes,No phone service,No,No,Yes,Yes,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),86.01,5120.36,0,Medium,No
+1179-TELCO,Female,1,Yes,No,40,Yes,Yes,Fiber optic,Yes,No,No internet service,No,Yes,No internet service,Two year,Yes,Electronic check,52.03,2035.22,2,Medium,No
+1180-TELCO,Female,0,Yes,No,36,Yes,No phone service,Fiber optic,No,No internet service,No internet service,No,Yes,No,Two year,Yes,Electronic check,35.31,1296.48,2,High,No
+1181-TELCO,Female,0,Yes,Yes,37,Yes,No phone service,Fiber optic,Yes,No internet service,No internet service,No,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),76.62,2827.48,2,Low,Yes
+1182-TELCO,Male,0,Yes,Yes,18,Yes,No phone service,Fiber optic,No internet service,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,66.86,1253.03,1,High,Yes
+1183-TELCO,Female,0,No,No,63,Yes,No,Fiber optic,No internet service,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),91.5,5724.23,0,Low,Yes
+1184-TELCO,Female,1,No,No,22,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,No,One year,No,Credit card (automatic),62.61,1412.98,4,Medium,No
+1185-TELCO,Female,0,No,No,11,Yes,No phone service,DSL,Yes,No internet service,Yes,No internet service,Yes,No,One year,No,Mailed check,52.28,573.08,0,Medium,No
+1186-TELCO,Male,0,Yes,No,58,Yes,Yes,DSL,Yes,Yes,No internet service,No,Yes,No,One year,Yes,Bank transfer (automatic),47.74,2801.64,2,Low,No
+1187-TELCO,Female,0,No,No,57,No,Yes,Fiber optic,No,No internet service,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),39.5,2283.21,0,Medium,Yes
+1188-TELCO,Female,0,No,No,4,Yes,Yes,No,No,Yes,No,Yes,No,No internet service,One year,Yes,Mailed check,44.96,221.44,0,Low,No
+1189-TELCO,Male,0,No,No,7,Yes,No phone service,Fiber optic,No,Yes,Yes,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),27.78,174.25,4,Low,Yes
+1190-TELCO,Female,0,No,Yes,61,Yes,No phone service,No,No,No,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),53.11,3284.69,2,Medium,No
+1191-TELCO,Female,0,No,No,54,No,Yes,No,No,Yes,Yes,No internet service,No,No,Month-to-month,No,Electronic check,21.93,1149.39,1,Medium,No
+1192-TELCO,Female,0,Yes,No,68,Yes,No,DSL,Yes,No,No,No,No internet service,No internet service,One year,Yes,Credit card (automatic),36.98,2472.84,1,Low,No
+1193-TELCO,Female,0,Yes,No,1,Yes,Yes,Fiber optic,Yes,No internet service,No,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),93.3,86.46,1,Low,Yes
+1194-TELCO,Female,0,No,Yes,55,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,50.96,2835.63,0,Low,Yes
+1195-TELCO,Male,0,No,No,3,Yes,Yes,No,No internet service,No internet service,No internet service,Yes,No,Yes,One year,Yes,Mailed check,85.41,253.57,3,Medium,Yes
+1196-TELCO,Male,0,No,No,38,Yes,Yes,No,No internet service,Yes,No,No internet service,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),90.3,3464.33,0,Medium,Yes
+1197-TELCO,Male,0,Yes,No,1,Yes,Yes,Fiber optic,No internet service,No internet service,No,No,No,No internet service,One year,Yes,Mailed check,76.66,99.63,0,Low,Yes
+1198-TELCO,Female,0,Yes,No,38,Yes,No phone service,DSL,Yes,No internet service,Yes,No,Yes,No internet service,One year,No,Electronic check,114.6,4325.74,2,Low,No
+1199-TELCO,Female,0,No,No,29,No,No,Fiber optic,Yes,No,No,No internet service,No internet service,No,One year,Yes,Bank transfer (automatic),20.4,636.49,4,Medium,No
+1200-TELCO,Female,0,Yes,No,5,Yes,No,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,92.48,418.48,1,High,Yes
+1201-TELCO,Male,0,Yes,Yes,21,Yes,Yes,Fiber optic,No,No internet service,No internet service,Yes,No,Yes,Month-to-month,Yes,Electronic check,114.61,2446.64,1,Medium,Yes
+1202-TELCO,Female,0,No,No,71,Yes,No phone service,No,No,No internet service,No internet service,No internet service,Yes,Yes,One year,Yes,Mailed check,104.91,7429.05,1,High,No
+1203-TELCO,Female,0,Yes,Yes,67,Yes,No phone service,Fiber optic,No internet service,Yes,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Credit card (automatic),35.12,2353.05,0,Low,Yes
+1204-TELCO,Male,0,Yes,No,47,Yes,No,Fiber optic,No,Yes,Yes,No internet service,No internet service,No,One year,Yes,Electronic check,51.1,2393.94,3,High,No
+1205-TELCO,Female,1,No,No,35,Yes,No phone service,Fiber optic,Yes,No internet service,No,No,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),35.58,1212.48,0,Medium,Yes
+1206-TELCO,Male,0,Yes,Yes,68,Yes,No,Fiber optic,No internet service,No,Yes,No,No internet service,Yes,Month-to-month,Yes,Electronic check,78.68,5336.05,1,High,Yes
+1207-TELCO,Male,0,Yes,No,69,Yes,No,DSL,No internet service,No internet service,No,No internet service,Yes,No,Month-to-month,No,Mailed check,89.82,6166.87,2,Medium,Yes
+1208-TELCO,Male,0,No,Yes,1,Yes,No,Fiber optic,No,Yes,No,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),50.12,20.51,2,Medium,Yes
+1209-TELCO,Female,0,Yes,No,68,No,No phone service,No,No internet service,No,No,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),72.47,4896.67,1,Medium,No
+1210-TELCO,Female,0,Yes,No,12,Yes,No,No,No,No,No internet service,No internet service,No internet service,Yes,One year,Yes,Mailed check,87.69,1051.18,0,Medium,No
+1211-TELCO,Female,0,No,No,60,Yes,No,DSL,No,Yes,Yes,No internet service,No,Yes,One year,No,Electronic check,60.59,3665.19,3,High,No
+1212-TELCO,Female,0,No,Yes,27,Yes,Yes,No,No internet service,No internet service,Yes,No,No internet service,No,Month-to-month,No,Electronic check,104.08,2817.06,2,Medium,Yes
+1213-TELCO,Female,0,No,No,56,Yes,No,Fiber optic,No,No internet service,No,No internet service,No,Yes,Two year,Yes,Credit card (automatic),95.79,5403.56,2,High,No
+1214-TELCO,Female,0,Yes,No,23,Yes,No,DSL,No,No internet service,Yes,No internet service,No,No,Month-to-month,Yes,Mailed check,24.75,582.9,3,Medium,Yes
+1215-TELCO,Female,1,No,No,25,Yes,Yes,DSL,No,Yes,No internet service,No internet service,Yes,Yes,Two year,No,Mailed check,80.67,2035.68,3,Medium,No
+1216-TELCO,Male,0,Yes,No,21,Yes,Yes,DSL,No,No,Yes,No internet service,No,Yes,One year,No,Credit card (automatic),41.9,896.66,1,Low,No
+1217-TELCO,Female,1,No,Yes,61,Yes,No phone service,No,No internet service,Yes,No,No,No internet service,Yes,One year,No,Bank transfer (automatic),74.28,4526.03,3,High,No
+1218-TELCO,Male,0,Yes,No,63,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,No,Mailed check,114.42,7227.39,1,Medium,Yes
+1219-TELCO,Female,0,No,Yes,52,Yes,No phone service,Fiber optic,Yes,Yes,No internet service,Yes,No internet service,No,Month-to-month,No,Credit card (automatic),106.6,5500.17,3,Medium,Yes
+1220-TELCO,Female,1,No,No,25,Yes,No phone service,DSL,No,No,No,No internet service,Yes,No,Month-to-month,Yes,Mailed check,58.9,1508.49,1,Medium,No
+1221-TELCO,Female,0,No,No,55,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No internet service,No internet service,One year,Yes,Credit card (automatic),47.55,2643.03,3,Medium,No
+1222-TELCO,Male,0,No,Yes,46,Yes,No phone service,DSL,No,No internet service,No,No internet service,No,No internet service,Month-to-month,No,Electronic check,41.81,1897.78,2,High,No
+1223-TELCO,Male,0,Yes,Yes,32,Yes,No,Fiber optic,Yes,No,Yes,Yes,No internet service,No internet service,One year,No,Electronic check,71.77,2323.44,3,Low,No
+1224-TELCO,Male,0,No,Yes,55,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No internet service,No,Month-to-month,Yes,Mailed check,29.73,1586.41,0,Medium,Yes
+1225-TELCO,Male,1,No,No,5,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,No,Yes,Two year,No,Mailed check,73.45,338.97,0,Low,No
+1226-TELCO,Female,0,Yes,No,36,Yes,No,No,No internet service,No,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.38,618.19,1,High,No
+1227-TELCO,Male,0,No,No,49,Yes,Yes,DSL,No internet service,No,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),50.8,2517.22,1,Low,No
+1228-TELCO,Female,0,Yes,Yes,58,Yes,No,Fiber optic,Yes,No internet service,No,Yes,Yes,No internet service,Month-to-month,No,Credit card (automatic),40.35,2365.89,1,Low,Yes
+1229-TELCO,Female,0,No,Yes,39,Yes,Yes,Fiber optic,No,No,No,No,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),115.86,4549.9,2,Medium,Yes
+1230-TELCO,Male,0,No,No,61,Yes,No,Fiber optic,No,No internet service,No internet service,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),91.34,5522.19,1,Medium,Yes
+1231-TELCO,Male,0,No,Yes,9,Yes,Yes,DSL,No,Yes,No,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),53.39,480.63,1,Medium,No
+1232-TELCO,Male,0,Yes,No,6,Yes,No phone service,DSL,Yes,No internet service,No,No,No internet service,Yes,Month-to-month,Yes,Electronic check,27.58,185.96,3,Low,Yes
+1233-TELCO,Male,0,No,No,35,Yes,No,No,Yes,Yes,Yes,No,Yes,No internet service,Month-to-month,Yes,Mailed check,70.19,2422.19,1,High,No
+1234-TELCO,Male,0,No,No,39,Yes,Yes,DSL,Yes,No,No,No internet service,No internet service,Yes,Two year,Yes,Bank transfer (automatic),39.7,1563.28,2,High,No
+1235-TELCO,Male,1,No,No,22,Yes,No,No,Yes,Yes,No,Yes,No internet service,No,Month-to-month,Yes,Electronic check,72.16,1545.93,3,Medium,Yes
+1236-TELCO,Male,0,Yes,No,41,Yes,No,No,No internet service,No,No internet service,No internet service,Yes,No,Two year,No,Credit card (automatic),102.2,4158.33,2,Medium,No
+1237-TELCO,Male,0,Yes,Yes,5,Yes,No,DSL,Yes,Yes,No internet service,No,No internet service,Yes,Two year,No,Mailed check,80.14,398.28,1,Medium,Yes
+1238-TELCO,Female,0,No,Yes,42,No,Yes,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),81.95,3457.26,0,Low,Yes
+1239-TELCO,Male,0,Yes,Yes,67,Yes,No phone service,Fiber optic,Yes,Yes,Yes,No,No internet service,No,Month-to-month,No,Bank transfer (automatic),72.62,4830.13,4,Medium,Yes
+1240-TELCO,Male,0,No,No,30,Yes,No phone service,No,No,Yes,Yes,Yes,No internet service,No,Month-to-month,Yes,Mailed check,111.44,3311.72,1,Medium,Yes
+1241-TELCO,Female,0,No,Yes,57,No,No phone service,No,No,No internet service,No internet service,No,No internet service,No internet service,One year,Yes,Bank transfer (automatic),111.91,6349.31,0,Medium,No
+1242-TELCO,Male,0,No,No,29,Yes,Yes,Fiber optic,No,Yes,No,No internet service,Yes,Yes,One year,Yes,Mailed check,69.78,1997.49,2,Medium,No
+1243-TELCO,Female,0,No,No,37,Yes,No phone service,Fiber optic,No internet service,No internet service,No,No,No,Yes,One year,No,Bank transfer (automatic),48.98,1784.92,1,High,No
+1244-TELCO,Female,0,No,No,13,Yes,Yes,DSL,No internet service,No,Yes,No,No,Yes,One year,No,Credit card (automatic),64.44,827.23,3,Medium,No
+1245-TELCO,Male,1,No,No,32,Yes,No,No,Yes,No,Yes,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),37.0,1199.38,1,Medium,No
+1246-TELCO,Female,0,No,Yes,46,Yes,No,No,No,No internet service,Yes,No,Yes,No internet service,Two year,Yes,Bank transfer (automatic),82.2,3775.0,1,Low,No
+1247-TELCO,Female,0,Yes,No,23,Yes,No phone service,DSL,No internet service,No,No internet service,No internet service,Yes,Yes,One year,Yes,Mailed check,68.51,1603.33,0,Medium,No
+1248-TELCO,Female,1,Yes,No,45,Yes,Yes,DSL,No,No,No,No internet service,No,No,One year,Yes,Credit card (automatic),28.63,1310.28,1,Medium,No
+1249-TELCO,Female,0,Yes,Yes,17,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,Yes,No internet service,Two year,Yes,Mailed check,38.11,610.52,0,Medium,No
+1250-TELCO,Male,0,Yes,Yes,66,No,Yes,DSL,No internet service,Yes,No,Yes,No internet service,No internet service,One year,Yes,Mailed check,66.45,4340.58,2,High,No
+1251-TELCO,Female,1,Yes,No,6,Yes,Yes,No,Yes,Yes,No internet service,Yes,No internet service,Yes,Month-to-month,No,Credit card (automatic),107.45,682.49,1,High,Yes
+1252-TELCO,Male,0,Yes,No,18,Yes,No,Fiber optic,Yes,No internet service,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,75.17,1311.04,1,Medium,Yes
+1253-TELCO,Female,0,Yes,No,22,Yes,Yes,DSL,No internet service,No internet service,Yes,No,No internet service,No,Month-to-month,No,Electronic check,86.74,1873.11,1,Medium,Yes
+1254-TELCO,Female,0,No,No,33,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,52.32,1678.77,2,High,No
+1255-TELCO,Female,0,No,No,30,Yes,No,No,No internet service,Yes,Yes,Yes,No internet service,No,Two year,Yes,Credit card (automatic),75.68,2283.23,1,Medium,No
+1256-TELCO,Female,0,No,No,32,No,No,Fiber optic,No internet service,No internet service,No internet service,Yes,Yes,No internet service,Month-to-month,No,Electronic check,63.21,2030.96,1,Low,Yes
+1257-TELCO,Male,0,No,No,42,Yes,Yes,Fiber optic,No,No internet service,Yes,No,No,No internet service,One year,No,Bank transfer (automatic),84.49,3597.27,1,Medium,No
+1258-TELCO,Male,1,Yes,No,10,Yes,No,DSL,Yes,Yes,No,Yes,No internet service,No internet service,Month-to-month,Yes,Mailed check,23.33,271.99,2,Low,Yes
+1259-TELCO,Female,0,Yes,No,36,Yes,Yes,No,Yes,No internet service,No internet service,Yes,No,No internet service,Month-to-month,Yes,Electronic check,67.83,2432.96,0,High,No
+1260-TELCO,Female,0,No,No,34,Yes,No,No,Yes,Yes,No,No internet service,Yes,Yes,Two year,No,Credit card (automatic),48.0,1619.16,3,Medium,No
+1261-TELCO,Male,0,No,No,28,No,No,DSL,No,No,No internet service,No internet service,No internet service,Yes,Two year,Yes,Credit card (automatic),51.03,1408.53,1,Medium,No
+1262-TELCO,Female,0,Yes,No,11,Yes,No phone service,DSL,No,No,No,No,No internet service,No,Month-to-month,Yes,Mailed check,114.82,1228.26,1,Low,Yes
+1263-TELCO,Female,0,No,No,39,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),36.61,1391.6,1,Medium,No
+1264-TELCO,Female,0,No,No,47,Yes,No phone service,DSL,Yes,Yes,No internet service,No internet service,No internet service,No,Month-to-month,No,Bank transfer (automatic),49.53,2291.14,3,High,Yes
+1265-TELCO,Male,0,No,No,19,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,Yes,No internet service,No,Month-to-month,No,Bank transfer (automatic),69.49,1281.72,3,Low,Yes
+1266-TELCO,Male,0,No,No,15,Yes,Yes,No,Yes,No,Yes,No,No internet service,No,Month-to-month,No,Electronic check,104.98,1548.75,0,Medium,Yes
+1267-TELCO,Male,1,Yes,No,28,Yes,No,Fiber optic,No,No,Yes,No,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),60.13,1664.31,0,High,Yes
+1268-TELCO,Female,0,No,Yes,24,Yes,No,No,No,No,No,No,Yes,No internet service,Two year,Yes,Bank transfer (automatic),93.01,2278.4,2,Medium,No
+1269-TELCO,Female,0,No,No,72,Yes,No,Fiber optic,No internet service,No internet service,No,Yes,No internet service,No internet service,One year,Yes,Mailed check,104.32,7518.89,3,Medium,Yes
+1270-TELCO,Male,0,Yes,Yes,9,Yes,No,Fiber optic,No,No internet service,No,No internet service,No,No,Two year,No,Credit card (automatic),49.41,493.45,1,Medium,No
+1271-TELCO,Male,1,Yes,No,47,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,No,Yes,No internet service,One year,Yes,Electronic check,57.72,2700.09,0,Medium,No
+1272-TELCO,Male,0,No,No,33,Yes,No,DSL,Yes,No,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,54.08,1780.4,0,Low,No
+1273-TELCO,Male,0,Yes,No,62,Yes,No,Fiber optic,No,No internet service,Yes,No internet service,No,No internet service,Two year,Yes,Mailed check,101.95,6303.36,1,Low,No
+1274-TELCO,Female,0,No,No,19,Yes,No phone service,Fiber optic,Yes,Yes,No,Yes,No,No internet service,Month-to-month,Yes,Mailed check,22.71,399.78,0,Medium,Yes
+1275-TELCO,Male,0,No,No,67,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),49.25,3264.07,0,High,No
+1276-TELCO,Female,0,Yes,No,40,Yes,No,Fiber optic,Yes,No internet service,No internet service,Yes,Yes,No,Month-to-month,No,Mailed check,86.53,3505.71,0,Low,Yes
+1277-TELCO,Male,0,No,No,47,Yes,No,Fiber optic,Yes,No internet service,No internet service,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),75.08,3577.44,2,Low,Yes
+1278-TELCO,Female,0,No,No,65,Yes,Yes,No,No,Yes,No internet service,Yes,No internet service,Yes,Two year,Yes,Mailed check,62.1,3990.99,1,Medium,No
+1279-TELCO,Male,0,No,Yes,29,Yes,No phone service,Fiber optic,Yes,No,Yes,Yes,No,No internet service,One year,No,Bank transfer (automatic),72.51,2067.82,0,High,No
+1280-TELCO,Male,0,No,Yes,50,Yes,No,No,No internet service,No,No internet service,No,Yes,No internet service,Two year,No,Credit card (automatic),38.11,1897.85,1,Medium,No
+1281-TELCO,Male,0,Yes,No,13,Yes,No,Fiber optic,No,No internet service,No,No internet service,No,No internet service,Two year,Yes,Bank transfer (automatic),61.54,768.65,4,High,No
+1282-TELCO,Male,0,Yes,No,1,Yes,No phone service,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),68.67,55.06,1,Low,Yes
+1283-TELCO,Female,0,No,Yes,34,No,No,Fiber optic,No,Yes,No internet service,No,Yes,No,Month-to-month,Yes,Credit card (automatic),108.82,3662.79,1,High,Yes
+1284-TELCO,Male,0,Yes,Yes,48,Yes,Yes,No,No internet service,No internet service,Yes,No internet service,Yes,No,Month-to-month,No,Mailed check,44.46,2129.73,2,Medium,No
+1285-TELCO,Female,1,No,Yes,48,Yes,No,Fiber optic,Yes,No internet service,Yes,Yes,No,No,One year,No,Credit card (automatic),105.47,5039.73,1,Medium,No
+1286-TELCO,Female,0,No,No,49,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,No,One year,No,Mailed check,83.0,4052.19,3,Medium,Yes
+1287-TELCO,Female,0,No,No,64,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),20.29,1257.99,0,High,Yes
+1288-TELCO,Female,0,No,No,61,Yes,No,Fiber optic,No internet service,No,Yes,No internet service,Yes,No,One year,Yes,Mailed check,91.08,5548.69,1,Low,No
+1289-TELCO,Male,1,No,Yes,29,Yes,No phone service,DSL,Yes,No,Yes,Yes,Yes,No internet service,One year,Yes,Bank transfer (automatic),21.82,681.11,0,Low,No
+1290-TELCO,Female,0,Yes,No,39,No,Yes,DSL,No,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Mailed check,118.49,4603.99,2,Medium,Yes
+1291-TELCO,Female,0,No,Yes,26,Yes,No phone service,DSL,Yes,Yes,No,No,No,Yes,Two year,No,Bank transfer (automatic),105.95,2792.34,0,High,No
+1292-TELCO,Female,0,Yes,Yes,17,Yes,No,No,No,Yes,Yes,Yes,No,No internet service,One year,No,Bank transfer (automatic),48.13,852.53,1,High,No
+1293-TELCO,Male,0,Yes,No,71,Yes,Yes,DSL,Yes,No,Yes,No internet service,No,Yes,Two year,No,Electronic check,44.12,3177.73,2,Medium,No
+1294-TELCO,Male,0,No,Yes,13,Yes,No,DSL,Yes,Yes,No,No,No,No internet service,Month-to-month,Yes,Mailed check,56.58,764.55,0,Medium,No
+1295-TELCO,Male,1,No,Yes,69,Yes,No phone service,Fiber optic,No internet service,No internet service,No internet service,No,Yes,No,Month-to-month,No,Mailed check,54.04,3744.72,0,Low,Yes
+1296-TELCO,Male,1,No,Yes,26,Yes,No,DSL,No internet service,No internet service,No internet service,Yes,No internet service,Yes,Month-to-month,No,Electronic check,55.67,1483.08,2,High,No
+1297-TELCO,Female,0,No,Yes,49,Yes,No,Fiber optic,No internet service,No,No,No internet service,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),50.24,2419.32,0,High,Yes
+1298-TELCO,Female,0,No,Yes,67,Yes,Yes,DSL,Yes,No,No internet service,Yes,No internet service,No,Two year,Yes,Bank transfer (automatic),80.67,5401.17,0,Medium,No
+1299-TELCO,Male,1,Yes,No,7,Yes,No,No,Yes,No,No internet service,Yes,No,No internet service,Month-to-month,Yes,Electronic check,34.76,292.25,2,Medium,Yes
+1300-TELCO,Female,0,No,No,58,Yes,No,No,Yes,Yes,Yes,No internet service,No internet service,Yes,One year,Yes,Electronic check,103.27,6016.62,3,High,No
+1301-TELCO,Female,0,No,No,49,Yes,No,No,No,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,No,Credit card (automatic),99.9,4941.31,0,High,Yes
+1302-TELCO,Female,0,Yes,No,53,Yes,Yes,Fiber optic,No,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,No,Bank transfer (automatic),66.14,3533.38,0,Medium,Yes
+1303-TELCO,Male,0,Yes,Yes,65,Yes,No phone service,Fiber optic,Yes,No internet service,No,No,No,Yes,Month-to-month,No,Credit card (automatic),103.95,6794.24,3,Medium,Yes
+1304-TELCO,Male,0,No,No,62,Yes,No phone service,DSL,No internet service,No,No internet service,No,Yes,No,One year,Yes,Mailed check,43.09,2692.23,1,Medium,No
+1305-TELCO,Female,0,Yes,No,17,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,Yes,No internet service,One year,Yes,Credit card (automatic),20.02,366.39,1,Medium,No
+1306-TELCO,Male,1,No,Yes,43,Yes,Yes,DSL,No internet service,Yes,Yes,No,No internet service,No,Month-to-month,No,Electronic check,80.48,3462.96,0,Medium,Yes
+1307-TELCO,Male,1,Yes,No,25,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Electronic check,64.27,1649.17,1,Medium,No
+1308-TELCO,Male,0,Yes,Yes,3,Yes,No phone service,Fiber optic,No internet service,No internet service,No,No internet service,No,No internet service,Month-to-month,No,Electronic check,75.25,258.25,1,Medium,Yes
+1309-TELCO,Male,0,No,No,29,Yes,Yes,Fiber optic,Yes,No,No internet service,Yes,No,Yes,Month-to-month,No,Electronic check,108.63,3184.66,3,Medium,Yes
+1310-TELCO,Male,1,Yes,No,32,Yes,No phone service,DSL,No,No internet service,No,No internet service,Yes,No,Month-to-month,Yes,Credit card (automatic),115.73,3720.66,4,Medium,Yes
+1311-TELCO,Female,0,Yes,No,26,No,No phone service,Fiber optic,No internet service,Yes,No internet service,Yes,No,No,Month-to-month,No,Credit card (automatic),82.01,2112.72,1,Medium,Yes
+1312-TELCO,Male,0,Yes,No,16,Yes,Yes,Fiber optic,No,Yes,No,No internet service,No internet service,No,Two year,No,Credit card (automatic),95.04,1474.2,3,High,Yes
+1313-TELCO,Female,1,Yes,No,25,Yes,Yes,Fiber optic,No internet service,Yes,Yes,Yes,No internet service,No internet service,Month-to-month,Yes,Electronic check,26.67,710.32,1,Medium,Yes
+1314-TELCO,Female,1,Yes,No,54,Yes,No,Fiber optic,Yes,No internet service,No,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,34.4,1866.21,1,Low,Yes
+1315-TELCO,Male,0,Yes,Yes,28,Yes,No,DSL,Yes,Yes,No,No internet service,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),91.94,2554.13,1,Medium,Yes
+1316-TELCO,Female,0,No,Yes,56,Yes,No phone service,No,Yes,No,Yes,No,No internet service,No internet service,One year,Yes,Bank transfer (automatic),61.6,3414.51,2,High,No
+1317-TELCO,Female,0,No,No,65,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,Yes,No,No internet service,Month-to-month,No,Electronic check,63.07,4132.5,0,High,Yes
+1318-TELCO,Female,0,Yes,No,41,Yes,Yes,DSL,No internet service,No internet service,No internet service,No,Yes,No,One year,Yes,Bank transfer (automatic),49.27,2053.72,1,Medium,No
+1319-TELCO,Male,0,No,No,51,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,79.29,4075.24,2,High,No
+1320-TELCO,Male,0,No,No,71,Yes,No phone service,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,36.86,2631.57,1,Low,Yes
+1321-TELCO,Female,0,No,No,29,Yes,No phone service,No,No internet service,No,No,No internet service,Yes,Yes,Two year,Yes,Electronic check,81.26,2343.14,3,High,No
+1322-TELCO,Male,0,Yes,No,19,Yes,No,Fiber optic,No,No internet service,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),35.72,659.09,1,Low,Yes
+1323-TELCO,Male,0,No,No,66,Yes,Yes,DSL,Yes,Yes,No internet service,No,No,No internet service,Two year,No,Mailed check,24.66,1578.42,2,Low,No
+1324-TELCO,Male,0,Yes,No,41,Yes,No,No,No,No,No,No internet service,No,No,Month-to-month,Yes,Mailed check,51.45,2142.81,1,Medium,No
+1325-TELCO,Male,1,No,No,45,Yes,No,Fiber optic,Yes,Yes,No internet service,No,No,No internet service,Two year,Yes,Credit card (automatic),41.48,1825.34,0,Medium,No
+1326-TELCO,Female,0,Yes,No,15,Yes,No,Fiber optic,No,No internet service,No,No internet service,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),107.59,1626.93,0,Medium,Yes
+1327-TELCO,Female,0,Yes,Yes,3,Yes,No,Fiber optic,No,Yes,Yes,Yes,No internet service,No internet service,One year,Yes,Credit card (automatic),23.77,71.72,1,High,No
+1328-TELCO,Male,0,No,No,11,Yes,Yes,DSL,Yes,No internet service,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),36.0,398.67,1,High,Yes
+1329-TELCO,Male,0,No,Yes,53,No,No,Fiber optic,No internet service,Yes,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),73.4,3932.87,0,Medium,Yes
+1330-TELCO,Female,0,Yes,Yes,46,Yes,Yes,Fiber optic,No,No internet service,No internet service,No internet service,No,No,Month-to-month,No,Credit card (automatic),66.6,3016.76,1,Medium,Yes
+1331-TELCO,Female,0,No,Yes,30,Yes,No,No,Yes,No,Yes,No,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),22.86,713.14,2,Low,No
+1332-TELCO,Male,0,No,No,57,Yes,No phone service,Fiber optic,No,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Mailed check,18.98,1037.07,1,Low,Yes
+1333-TELCO,Female,0,No,No,18,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,117.55,2069.72,3,Medium,Yes
+1334-TELCO,Male,0,Yes,Yes,51,No,No phone service,Fiber optic,No internet service,No internet service,Yes,No internet service,No,No,One year,No,Bank transfer (automatic),84.46,4300.44,3,Low,Yes
+1335-TELCO,Male,0,Yes,No,48,Yes,No,No,No,No,No internet service,Yes,No,No internet service,One year,No,Mailed check,54.97,2594.87,0,Medium,No
+1336-TELCO,Female,1,No,No,66,Yes,No,No,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),65.53,4353.89,1,Medium,No
+1337-TELCO,Female,0,No,No,8,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,No,No internet service,One year,No,Bank transfer (automatic),45.04,363.28,1,Low,No
+1338-TELCO,Male,0,No,Yes,22,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No,Yes,No,Month-to-month,No,Mailed check,52.91,1116.92,0,Medium,Yes
+1339-TELCO,Male,0,Yes,No,6,Yes,No phone service,Fiber optic,No internet service,No,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),83.48,454.93,0,Low,Yes
+1340-TELCO,Female,0,Yes,No,57,Yes,Yes,Fiber optic,No,No internet service,No,Yes,No,No internet service,Month-to-month,Yes,Credit card (automatic),106.97,6108.56,1,Medium,Yes
+1341-TELCO,Male,0,No,Yes,36,No,Yes,DSL,No,No internet service,No,Yes,No internet service,No,Two year,Yes,Electronic check,36.76,1353.97,0,High,No
+1342-TELCO,Female,0,No,Yes,57,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),102.71,5848.25,2,Medium,Yes
+1343-TELCO,Male,1,No,No,49,Yes,No phone service,DSL,No internet service,No internet service,Yes,Yes,No,No internet service,Month-to-month,No,Electronic check,30.47,1498.49,1,Low,No
+1344-TELCO,Female,0,No,No,45,Yes,No,No,No,No internet service,No,No,Yes,No internet service,One year,No,Bank transfer (automatic),39.86,1823.68,2,Medium,No
+1345-TELCO,Female,0,No,No,66,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),21.99,1462.39,5,Low,Yes
+1346-TELCO,Female,0,No,No,45,No,No,No,No internet service,No internet service,No,Yes,Yes,No,Two year,No,Credit card (automatic),32.4,1430.48,1,Medium,No
+1347-TELCO,Male,1,Yes,No,20,No,No phone service,Fiber optic,Yes,Yes,No,No internet service,No internet service,No,Two year,No,Bank transfer (automatic),110.44,2220.11,1,Medium,No
+1348-TELCO,Male,0,No,No,64,Yes,No,Fiber optic,Yes,Yes,No internet service,Yes,Yes,No,Month-to-month,No,Mailed check,64.42,4135.71,2,Medium,Yes
+1349-TELCO,Female,0,Yes,Yes,67,Yes,No phone service,Fiber optic,No internet service,Yes,Yes,No internet service,Yes,No,Month-to-month,No,Mailed check,26.06,1769.43,0,High,Yes
+1350-TELCO,Male,0,No,No,3,Yes,No phone service,DSL,Yes,Yes,No internet service,No internet service,No internet service,Yes,Month-to-month,No,Electronic check,114.7,356.19,2,Medium,Yes
+1351-TELCO,Female,0,No,No,54,No,No,Fiber optic,No,Yes,No,No internet service,No,No internet service,One year,Yes,Electronic check,106.59,5802.78,1,Low,No
+1352-TELCO,Female,0,Yes,No,64,Yes,Yes,DSL,No internet service,No,Yes,No,No,No,Month-to-month,No,Mailed check,94.1,5992.13,1,Medium,Yes
+1353-TELCO,Male,1,Yes,No,40,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,One year,No,Electronic check,112.06,4527.51,1,High,No
+1354-TELCO,Male,0,Yes,No,59,No,Yes,Fiber optic,No,Yes,No internet service,No internet service,Yes,No internet service,One year,Yes,Electronic check,40.37,2385.66,1,Low,No
+1355-TELCO,Female,0,Yes,Yes,55,No,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,102.31,5644.25,1,Medium,Yes
+1356-TELCO,Male,0,No,No,62,Yes,No,DSL,Yes,No,No internet service,Yes,No,Yes,Month-to-month,No,Mailed check,87.59,5390.53,1,Medium,Yes
+1357-TELCO,Male,0,Yes,Yes,4,Yes,Yes,DSL,No,No internet service,No,No,Yes,No,One year,Yes,Mailed check,105.66,410.7,1,Medium,Yes
+1358-TELCO,Female,0,No,No,60,No,Yes,Fiber optic,No internet service,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),98.34,5927.34,3,High,Yes
+1359-TELCO,Female,0,Yes,Yes,30,Yes,No,No,Yes,No,No,Yes,No,No internet service,Two year,Yes,Credit card (automatic),53.07,1612.79,1,Medium,No
+1360-TELCO,Male,0,No,Yes,2,No,No,Fiber optic,No,No internet service,Yes,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,96.08,146.17,0,Medium,Yes
+1361-TELCO,Female,0,No,No,62,Yes,No,Fiber optic,No,No internet service,No internet service,No,Yes,No,One year,Yes,Bank transfer (automatic),44.63,2771.72,3,High,No
+1362-TELCO,Female,0,No,Yes,49,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No internet service,Yes,Yes,Two year,Yes,Mailed check,51.27,2471.06,0,Medium,No
+1363-TELCO,Male,0,No,No,9,Yes,No phone service,DSL,Yes,Yes,No,No,Yes,No,Two year,No,Credit card (automatic),29.09,311.4,3,Medium,Yes
+1364-TELCO,Female,0,No,No,31,Yes,Yes,No,Yes,No internet service,No internet service,No,Yes,No internet service,Month-to-month,Yes,Electronic check,112.23,3518.86,2,Medium,Yes
+1365-TELCO,Female,0,No,Yes,61,Yes,No phone service,Fiber optic,Yes,Yes,Yes,No,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),47.5,2849.61,1,Medium,Yes
+1366-TELCO,Male,0,Yes,Yes,48,Yes,No,DSL,No internet service,Yes,No,Yes,No,Yes,One year,Yes,Bank transfer (automatic),70.57,3423.22,2,High,No
+1367-TELCO,Male,0,No,No,25,Yes,No phone service,Fiber optic,Yes,No internet service,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,57.58,1481.44,4,Medium,Yes
+1368-TELCO,Female,1,Yes,No,36,Yes,No,DSL,No internet service,No internet service,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),114.72,4115.27,1,Medium,Yes
+1369-TELCO,Female,1,Yes,No,8,Yes,No,No,No internet service,Yes,Yes,No internet service,Yes,No,Two year,No,Electronic check,51.92,437.31,0,High,No
+1370-TELCO,Male,0,No,No,58,Yes,No phone service,DSL,Yes,No,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),96.49,5590.63,4,Medium,Yes
+1371-TELCO,Male,0,Yes,No,45,Yes,No,Fiber optic,No internet service,Yes,No,No internet service,No,Yes,Month-to-month,Yes,Bank transfer (automatic),104.22,4705.42,2,Low,Yes
+1372-TELCO,Male,0,No,No,62,Yes,No phone service,DSL,Yes,No,No,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),62.03,3829.89,3,Medium,Yes
+1373-TELCO,Male,0,Yes,No,39,Yes,No,Fiber optic,Yes,No internet service,No,No,Yes,No,One year,Yes,Electronic check,56.26,2176.4,3,High,No
+1374-TELCO,Female,0,No,No,58,Yes,Yes,Fiber optic,No,No,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,93.4,5409.64,4,High,Yes
+1375-TELCO,Male,0,Yes,Yes,64,Yes,Yes,Fiber optic,Yes,No internet service,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),110.0,7004.56,0,Medium,Yes
+1376-TELCO,Male,0,No,No,44,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,94.12,4174.39,1,Low,Yes
+1377-TELCO,Female,0,No,No,29,No,No,No,No internet service,Yes,No,No internet service,Yes,No,Month-to-month,No,Electronic check,41.08,1176.19,1,High,No
+1378-TELCO,Male,0,No,No,59,Yes,No phone service,DSL,No,No internet service,No,No,No,Yes,One year,No,Credit card (automatic),107.52,6333.69,1,Medium,No
+1379-TELCO,Female,0,No,No,71,Yes,Yes,DSL,No internet service,No internet service,No internet service,Yes,Yes,No,Month-to-month,Yes,Mailed check,57.2,4100.61,1,High,No
+1380-TELCO,Male,0,Yes,No,9,No,No phone service,DSL,Yes,No internet service,No,Yes,No,No internet service,Two year,Yes,Mailed check,76.16,685.1,0,Medium,No
+1381-TELCO,Male,0,No,No,6,Yes,No,No,No internet service,Yes,No internet service,No,No internet service,Yes,Month-to-month,Yes,Electronic check,101.81,615.29,1,Low,Yes
+1382-TELCO,Male,0,Yes,No,29,Yes,No,Fiber optic,No internet service,Yes,Yes,No,No internet service,Yes,Two year,No,Credit card (automatic),37.18,1123.87,1,Medium,No
+1383-TELCO,Female,0,Yes,No,58,Yes,No phone service,Fiber optic,Yes,No,No internet service,No,No,Yes,Month-to-month,No,Mailed check,97.09,5669.89,5,Medium,Yes
+1384-TELCO,Female,0,Yes,No,17,Yes,No,Fiber optic,No internet service,No internet service,No,No internet service,Yes,No internet service,One year,Yes,Credit card (automatic),78.16,1295.67,1,Medium,No
+1385-TELCO,Male,0,No,No,16,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,108.03,1725.8,2,High,Yes
+1386-TELCO,Female,0,Yes,No,3,Yes,No phone service,DSL,No,Yes,No,Yes,No internet service,No internet service,Month-to-month,No,Electronic check,35.53,153.72,2,Medium,Yes
+1387-TELCO,Female,0,Yes,No,21,Yes,Yes,DSL,Yes,No,No internet service,No,No,No,Two year,No,Credit card (automatic),60.53,1258.37,2,High,No
+1388-TELCO,Female,0,Yes,No,64,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No internet service,No internet service,Two year,No,Bank transfer (automatic),101.95,6511.96,3,Medium,Yes
+1389-TELCO,Female,0,No,No,36,Yes,Yes,DSL,No internet service,Yes,Yes,Yes,No internet service,No,Month-to-month,No,Electronic check,20.18,695.98,2,High,No
+1390-TELCO,Female,0,No,No,62,Yes,No phone service,DSL,No,Yes,No internet service,No internet service,Yes,No internet service,One year,No,Electronic check,29.53,1792.29,1,High,No
+1391-TELCO,Female,1,Yes,Yes,42,Yes,No,No,Yes,No internet service,No internet service,No,No,No internet service,One year,Yes,Electronic check,117.8,4971.63,1,Medium,No
+1392-TELCO,Male,0,No,No,42,Yes,Yes,No,No,No,Yes,No internet service,No internet service,Yes,Two year,No,Electronic check,46.43,1977.06,2,Medium,No
+1393-TELCO,Male,0,No,Yes,61,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No internet service,Month-to-month,No,Credit card (automatic),116.29,7140.59,1,Medium,Yes
+1394-TELCO,Female,0,Yes,No,13,Yes,Yes,DSL,No internet service,Yes,No internet service,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),36.59,503.01,3,Medium,Yes
+1395-TELCO,Male,0,Yes,No,11,Yes,No,DSL,Yes,No,No,No,No internet service,No,Month-to-month,Yes,Credit card (automatic),54.54,574.28,4,Medium,Yes
+1396-TELCO,Male,0,No,Yes,54,Yes,No,Fiber optic,No internet service,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),93.91,5025.15,2,High,Yes
+1397-TELCO,Male,1,Yes,Yes,16,Yes,No phone service,No,Yes,No internet service,No internet service,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),84.36,1398.3,1,High,No
+1398-TELCO,Male,0,No,No,8,Yes,No,DSL,No,No internet service,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),76.65,597.25,0,Medium,Yes
+1399-TELCO,Female,0,No,No,59,Yes,No phone service,DSL,Yes,No,Yes,Yes,No internet service,No internet service,Month-to-month,No,Credit card (automatic),71.5,4199.7,1,Medium,No
+1400-TELCO,Male,0,No,No,57,Yes,No phone service,Fiber optic,Yes,No internet service,Yes,No,No,Yes,One year,Yes,Electronic check,103.02,5912.74,1,Medium,No
+1401-TELCO,Male,0,No,Yes,40,Yes,No phone service,Fiber optic,No,Yes,No internet service,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),41.86,1682.91,0,Medium,No
+1402-TELCO,Female,0,No,No,59,Yes,No phone service,DSL,No,Yes,No,No internet service,Yes,Yes,Month-to-month,No,Electronic check,62.72,3671.97,0,Medium,No
+1403-TELCO,Female,0,No,No,2,Yes,No phone service,Fiber optic,Yes,Yes,Yes,No internet service,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),33.87,106.65,0,High,Yes
+1404-TELCO,Male,0,Yes,No,10,Yes,Yes,DSL,No internet service,Yes,No,No internet service,No,No,Two year,Yes,Mailed check,78.14,830.74,1,Medium,No
+1405-TELCO,Male,1,Yes,No,44,Yes,No,Fiber optic,Yes,No,No,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),43.43,1869.59,3,Low,Yes
+1406-TELCO,Male,0,No,No,11,Yes,Yes,Fiber optic,No,No internet service,Yes,No,No internet service,No internet service,One year,No,Bank transfer (automatic),51.8,606.03,1,High,Yes
+1407-TELCO,Male,0,No,Yes,2,Yes,No phone service,No,No internet service,No internet service,No,Yes,No internet service,Yes,One year,Yes,Electronic check,65.61,120.27,1,Medium,No
+1408-TELCO,Male,0,No,No,50,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No internet service,Month-to-month,No,Bank transfer (automatic),20.94,1049.41,1,High,Yes
+1409-TELCO,Male,0,Yes,No,12,Yes,Yes,No,No,No,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),27.49,371.36,2,Low,No
+1410-TELCO,Female,0,No,No,23,Yes,Yes,Fiber optic,No internet service,Yes,Yes,No internet service,Yes,No internet service,One year,No,Electronic check,87.19,2052.71,5,Low,Yes
+1411-TELCO,Male,0,Yes,Yes,18,Yes,No phone service,Fiber optic,No,Yes,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Mailed check,61.36,1080.7,2,High,Yes
+1412-TELCO,Male,0,No,No,62,Yes,Yes,Fiber optic,No,No,Yes,No internet service,No,No internet service,One year,Yes,Mailed check,105.16,6491.21,3,Low,Yes
+1413-TELCO,Female,0,No,Yes,62,Yes,Yes,No,No,No,Yes,No internet service,No,No,One year,Yes,Mailed check,88.06,5417.77,3,High,No
+1414-TELCO,Female,0,Yes,No,38,Yes,Yes,No,No,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic),19.06,730.46,1,High,No
+1415-TELCO,Female,0,Yes,No,67,Yes,Yes,DSL,No,No internet service,No,No,Yes,No internet service,Two year,Yes,Electronic check,80.23,5326.77,2,Medium,No
+1416-TELCO,Female,0,No,No,38,Yes,Yes,No,No,Yes,No internet service,No,Yes,No internet service,Month-to-month,Yes,Mailed check,27.67,1042.65,1,Low,No
+1417-TELCO,Male,1,No,Yes,67,Yes,No phone service,No,No,No internet service,No,No internet service,No,No,Month-to-month,Yes,Mailed check,96.73,6438.25,0,Medium,Yes
+1418-TELCO,Male,0,No,Yes,61,Yes,No phone service,Fiber optic,No,No internet service,No,No,No,Yes,Month-to-month,Yes,Mailed check,117.9,7182.42,1,High,Yes
+1419-TELCO,Male,0,Yes,No,1,Yes,Yes,DSL,No,No,Yes,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,71.64,25.63,5,Medium,Yes
+1420-TELCO,Male,1,Yes,Yes,45,Yes,No phone service,No,Yes,No,No,No,No internet service,No,Month-to-month,Yes,Electronic check,86.87,3942.67,1,Medium,Yes
+1421-TELCO,Male,0,Yes,Yes,28,Yes,No phone service,No,Yes,Yes,Yes,No internet service,No,No internet service,Two year,No,Mailed check,42.1,1149.77,2,Medium,No
+1422-TELCO,Male,1,Yes,No,21,Yes,No,DSL,No,No internet service,No internet service,Yes,No,No internet service,One year,No,Bank transfer (automatic),62.23,1289.66,1,Low,No
+1423-TELCO,Female,0,Yes,No,13,Yes,Yes,No,Yes,No internet service,No,Yes,Yes,No internet service,One year,Yes,Bank transfer (automatic),104.29,1392.77,2,High,No
+1424-TELCO,Male,0,Yes,Yes,27,Yes,No phone service,DSL,No internet service,Yes,No,No,No,No internet service,One year,Yes,Electronic check,35.08,971.79,5,High,No
+1425-TELCO,Female,0,No,No,7,Yes,No phone service,DSL,Yes,Yes,No,Yes,No internet service,No internet service,Two year,No,Credit card (automatic),44.94,286.48,0,High,No
+1426-TELCO,Female,0,No,Yes,22,No,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,63.02,1343.63,1,Medium,Yes
+1427-TELCO,Male,0,Yes,No,53,Yes,No,Fiber optic,No,No,Yes,No internet service,No internet service,Yes,Two year,No,Mailed check,89.83,4782.56,2,High,No
+1428-TELCO,Female,0,No,No,4,Yes,Yes,Fiber optic,Yes,Yes,No,No internet service,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),56.03,213.19,1,Low,Yes
+1429-TELCO,Male,0,No,No,23,Yes,No,DSL,No,Yes,No,No,Yes,No,Two year,No,Electronic check,111.49,2590.88,3,Medium,No
+1430-TELCO,Female,0,Yes,No,70,Yes,Yes,No,No internet service,No internet service,No internet service,No,No internet service,Yes,One year,Yes,Credit card (automatic),27.74,1936.33,2,Medium,No
+1431-TELCO,Male,0,No,No,33,Yes,Yes,DSL,No internet service,Yes,No internet service,No,No,Yes,Month-to-month,No,Bank transfer (automatic),55.52,1816.76,4,High,Yes
+1432-TELCO,Female,1,Yes,No,28,No,Yes,DSL,No,No internet service,No internet service,No internet service,No internet service,No,One year,Yes,Credit card (automatic),89.5,2501.12,2,High,No
+1433-TELCO,Male,0,Yes,Yes,8,Yes,Yes,DSL,No internet service,No internet service,No internet service,Yes,Yes,Yes,Month-to-month,No,Electronic check,40.96,352.54,0,High,Yes
+1434-TELCO,Male,0,No,No,1,Yes,No,Fiber optic,No internet service,No,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,84.22,124.44,1,High,Yes
+1435-TELCO,Male,0,Yes,No,37,Yes,No,No,Yes,Yes,Yes,No internet service,Yes,Yes,One year,Yes,Electronic check,34.75,1240.73,2,High,No
+1436-TELCO,Male,0,Yes,No,63,Yes,No phone service,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),23.88,1506.85,1,Low,Yes
+1437-TELCO,Male,1,Yes,No,22,Yes,Yes,No,Yes,No internet service,No internet service,Yes,No,Yes,Month-to-month,Yes,Electronic check,30.41,622.3,3,High,Yes
+1438-TELCO,Female,0,Yes,No,70,Yes,No,DSL,No,No,No,No,Yes,No internet service,Two year,No,Bank transfer (automatic),111.71,7816.54,1,Medium,No
+1439-TELCO,Female,0,Yes,Yes,21,No,No,Fiber optic,Yes,No,Yes,Yes,No,No internet service,One year,Yes,Bank transfer (automatic),73.7,1586.23,4,Medium,No
+1440-TELCO,Female,0,Yes,No,35,Yes,No,Fiber optic,No,Yes,No internet service,Yes,Yes,No internet service,Two year,No,Mailed check,98.28,3425.96,2,Low,No
+1441-TELCO,Male,0,Yes,No,5,Yes,Yes,Fiber optic,No,No internet service,No internet service,Yes,No,No internet service,One year,Yes,Bank transfer (automatic),51.68,301.65,0,Medium,No
+1442-TELCO,Female,0,Yes,No,60,Yes,No phone service,DSL,No,Yes,No internet service,Yes,No,No,Month-to-month,No,Bank transfer (automatic),77.81,4681.66,3,Medium,Yes
+1443-TELCO,Male,0,No,No,46,Yes,No,Fiber optic,No,Yes,No,No,No,No internet service,Month-to-month,No,Mailed check,67.99,3170.96,0,Medium,Yes
+1444-TELCO,Male,0,No,No,50,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No internet service,One year,Yes,Credit card (automatic),113.3,5690.72,1,Medium,No
+1445-TELCO,Female,0,No,No,48,Yes,No,Fiber optic,Yes,Yes,No,Yes,No internet service,No internet service,Two year,No,Mailed check,93.38,4442.58,3,High,Yes
+1446-TELCO,Female,0,Yes,Yes,6,Yes,No,Fiber optic,No,No internet service,No internet service,Yes,No internet service,No internet service,Month-to-month,No,Mailed check,91.67,523.14,0,High,Yes
+1447-TELCO,Male,1,Yes,Yes,56,Yes,No phone service,DSL,No internet service,No,No,No,No internet service,No,Two year,Yes,Electronic check,22.91,1272.38,4,Medium,No
+1448-TELCO,Female,1,No,Yes,59,Yes,No,Fiber optic,No internet service,Yes,No internet service,No,No,Yes,Two year,No,Electronic check,73.49,4302.92,0,Medium,No
+1449-TELCO,Male,0,No,No,29,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,65.18,1889.71,4,Low,No
+1450-TELCO,Male,0,No,Yes,71,Yes,Yes,No,No internet service,Yes,No internet service,No internet service,No,No internet service,Two year,No,Electronic check,111.5,7913.64,2,Medium,No
+1451-TELCO,Male,0,Yes,No,18,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No internet service,Month-to-month,Yes,Mailed check,44.11,839.61,2,Low,Yes
+1452-TELCO,Male,0,No,No,2,Yes,No phone service,DSL,Yes,No,Yes,No,No,No internet service,Two year,Yes,Electronic check,45.37,84.11,2,High,No
+1453-TELCO,Male,1,No,No,8,Yes,Yes,No,No,No,No internet service,No,Yes,Yes,One year,Yes,Bank transfer (automatic),59.59,505.28,1,Medium,No
+1454-TELCO,Female,0,Yes,No,54,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,42.71,2350.53,1,Low,Yes
+1455-TELCO,Female,0,No,Yes,38,Yes,No phone service,DSL,No,No,Yes,Yes,Yes,No internet service,Two year,No,Electronic check,31.23,1224.44,0,Medium,No
+1456-TELCO,Male,0,Yes,No,48,Yes,No,Fiber optic,No internet service,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),104.42,4983.03,4,Medium,Yes
+1457-TELCO,Male,0,Yes,No,27,Yes,No phone service,DSL,No internet service,No internet service,No internet service,Yes,No internet service,No,Month-to-month,Yes,Mailed check,74.36,2007.32,1,Medium,No
+1458-TELCO,Female,0,Yes,No,20,No,Yes,No,Yes,No,No,Yes,No,No internet service,One year,Yes,Electronic check,104.82,2081.17,0,Low,No
+1459-TELCO,Female,0,No,No,12,Yes,No phone service,No,No internet service,No,No internet service,No,No,No internet service,Month-to-month,No,Electronic check,101.78,1211.35,1,High,Yes
+1460-TELCO,Male,0,No,No,43,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),46.6,1989.88,1,Medium,No
+1461-TELCO,Female,0,Yes,No,61,Yes,No phone service,Fiber optic,No internet service,Yes,No internet service,No internet service,Yes,No,Two year,Yes,Bank transfer (automatic),73.3,4503.94,1,Low,No
+1462-TELCO,Male,0,No,No,31,Yes,Yes,Fiber optic,Yes,Yes,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),26.61,820.12,0,Low,Yes
+1463-TELCO,Female,0,No,No,61,Yes,Yes,Fiber optic,No,Yes,No internet service,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),110.23,6726.4,1,Medium,Yes
+1464-TELCO,Male,0,No,No,67,Yes,No phone service,DSL,No internet service,No internet service,No,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),58.88,3993.2,2,Low,No
+1465-TELCO,Female,0,No,Yes,35,Yes,No,Fiber optic,Yes,No internet service,No internet service,No,No internet service,Yes,Month-to-month,No,Mailed check,57.81,1979.35,3,Low,Yes
+1466-TELCO,Male,0,Yes,No,15,Yes,No phone service,Fiber optic,No internet service,No,Yes,No internet service,No internet service,No,One year,Yes,Electronic check,48.68,729.0,1,Medium,No
+1467-TELCO,Female,0,No,Yes,16,No,No,DSL,No,No internet service,No internet service,Yes,Yes,Yes,One year,No,Electronic check,64.55,1060.21,0,Medium,No
+1468-TELCO,Female,0,Yes,No,13,Yes,No,Fiber optic,Yes,No,Yes,No internet service,No,Yes,Two year,Yes,Credit card (automatic),43.55,531.27,2,Low,No
+1469-TELCO,Male,0,Yes,No,35,Yes,No phone service,No,No internet service,No,No,No internet service,No internet service,Yes,One year,Yes,Electronic check,55.92,1968.35,2,Medium,No
+1470-TELCO,Female,0,No,Yes,59,Yes,No,No,No internet service,No internet service,No,No,Yes,Yes,Month-to-month,No,Electronic check,98.64,5793.71,1,Medium,Yes
+1471-TELCO,Male,1,Yes,No,21,Yes,Yes,DSL,No,No,No internet service,Yes,No internet service,No,Two year,Yes,Mailed check,102.09,2180.63,0,Low,No
+1472-TELCO,Female,0,No,No,54,Yes,No phone service,DSL,No,Yes,No internet service,No,No internet service,No internet service,One year,Yes,Electronic check,48.82,2618.99,1,Medium,No
+1473-TELCO,Male,0,No,No,30,Yes,No,DSL,Yes,No,No internet service,No internet service,Yes,No internet service,One year,No,Mailed check,65.39,1944.61,2,Low,No
+1474-TELCO,Female,0,Yes,No,48,Yes,Yes,No,No internet service,Yes,Yes,No internet service,No internet service,No,One year,Yes,Credit card (automatic),106.07,5101.18,0,Low,No
+1475-TELCO,Male,0,Yes,No,35,Yes,No phone service,DSL,No internet service,No internet service,No,No,No internet service,No internet service,Two year,No,Mailed check,23.54,792.26,4,Medium,No
+1476-TELCO,Female,0,Yes,Yes,38,Yes,Yes,Fiber optic,No,No internet service,Yes,No,No internet service,Yes,One year,Yes,Bank transfer (automatic),107.61,4067.67,0,Low,No
+1477-TELCO,Male,0,Yes,No,31,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),40.28,1240.34,4,Low,Yes
+1478-TELCO,Female,0,No,Yes,24,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No,No,Yes,One year,Yes,Credit card (automatic),86.44,2059.92,3,Medium,Yes
+1479-TELCO,Male,0,No,No,49,Yes,No,Fiber optic,No internet service,No,No internet service,No,No internet service,No,Month-to-month,Yes,Electronic check,76.8,3765.69,1,High,Yes
+1480-TELCO,Male,0,No,Yes,32,Yes,No phone service,Fiber optic,No internet service,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,No,Mailed check,73.82,2372.2,0,Medium,Yes
+1481-TELCO,Male,0,Yes,No,55,Yes,No phone service,DSL,Yes,No,Yes,No,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),104.62,5760.77,1,High,Yes
+1482-TELCO,Female,0,Yes,No,58,Yes,No,Fiber optic,Yes,No,No internet service,Yes,No internet service,No,Month-to-month,Yes,Mailed check,28.46,1666.1,1,High,Yes
+1483-TELCO,Male,0,Yes,Yes,3,Yes,No phone service,DSL,No,Yes,No internet service,No internet service,No,Yes,Month-to-month,Yes,Bank transfer (automatic),53.13,140.16,3,High,Yes
+1484-TELCO,Female,0,No,No,69,Yes,Yes,Fiber optic,No,No internet service,Yes,No internet service,No,Yes,Month-to-month,Yes,Mailed check,72.34,4954.1,3,High,Yes
+1485-TELCO,Male,0,Yes,No,10,Yes,No phone service,No,Yes,No,No internet service,Yes,No,No internet service,One year,No,Electronic check,99.78,1023.88,0,Medium,No
+1486-TELCO,Female,0,No,No,25,Yes,No,DSL,Yes,Yes,No internet service,Yes,No internet service,No,Two year,No,Credit card (automatic),40.0,1035.08,1,Medium,No
+1487-TELCO,Male,0,Yes,No,68,Yes,Yes,No,No internet service,No,Yes,No internet service,No internet service,Yes,Two year,No,Electronic check,98.94,6703.62,2,Low,No
+1488-TELCO,Female,0,No,No,61,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,58.41,3553.72,1,Medium,Yes
+1489-TELCO,Female,0,No,No,29,Yes,Yes,DSL,Yes,Yes,No,No internet service,No internet service,Yes,One year,No,Bank transfer (automatic),37.24,1079.82,3,High,No
+1490-TELCO,Male,0,Yes,Yes,19,Yes,Yes,Fiber optic,No internet service,No,Yes,No internet service,No internet service,Yes,Two year,Yes,Bank transfer (automatic),94.53,1799.4,2,Medium,No
+1491-TELCO,Female,0,Yes,Yes,43,Yes,No phone service,DSL,Yes,No internet service,No internet service,Yes,No,No internet service,Month-to-month,Yes,Credit card (automatic),27.39,1193.72,2,Medium,No
+1492-TELCO,Female,0,No,No,66,Yes,Yes,Fiber optic,No,No internet service,Yes,No internet service,No,No internet service,One year,Yes,Electronic check,69.98,4572.84,0,Medium,No
+1493-TELCO,Male,0,No,No,61,No,No,Fiber optic,No,Yes,Yes,No,No,No internet service,One year,No,Electronic check,24.67,1527.02,1,Medium,No
+1494-TELCO,Female,0,Yes,No,43,Yes,No phone service,DSL,No internet service,No internet service,Yes,Yes,No,No internet service,Month-to-month,No,Electronic check,54.07,2281.21,2,Medium,No
+1495-TELCO,Female,0,Yes,No,25,Yes,No,Fiber optic,Yes,Yes,No,No internet service,No,No,Two year,Yes,Bank transfer (automatic),78.66,1963.33,1,Medium,No
+1496-TELCO,Female,1,No,No,20,Yes,Yes,No,No,No internet service,No,No internet service,Yes,Yes,Two year,No,Credit card (automatic),74.14,1515.57,1,Medium,No
+1497-TELCO,Male,0,Yes,No,48,Yes,No,No,No,No,No internet service,No,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),58.92,2823.28,1,Medium,No
+1498-TELCO,Female,1,No,No,24,Yes,No,Fiber optic,No,No internet service,No,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,61.37,1437.79,6,High,Yes
+1499-TELCO,Male,0,No,No,11,Yes,Yes,No,No,Yes,Yes,No internet service,No,No,Month-to-month,Yes,Mailed check,41.04,499.94,0,High,Yes
+1500-TELCO,Female,0,Yes,No,55,Yes,No phone service,Fiber optic,Yes,Yes,No,No internet service,No,Yes,Month-to-month,No,Bank transfer (automatic),64.07,3562.78,0,Low,Yes
+1501-TELCO,Female,0,Yes,No,28,Yes,No,Fiber optic,Yes,No internet service,Yes,No internet service,No,Yes,Month-to-month,No,Credit card (automatic),114.05,3220.53,2,High,Yes
+1502-TELCO,Female,1,Yes,No,69,No,Yes,No,Yes,No,No,No,Yes,No internet service,Month-to-month,Yes,Electronic check,103.72,7147.83,5,Medium,Yes
+1503-TELCO,Male,0,Yes,No,63,Yes,No phone service,Fiber optic,Yes,Yes,No,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,32.85,2037.93,1,Medium,Yes
+1504-TELCO,Female,0,Yes,Yes,59,Yes,No phone service,Fiber optic,No,Yes,No,No internet service,Yes,No,Two year,Yes,Bank transfer (automatic),21.24,1297.3,1,Medium,No
+1505-TELCO,Female,0,No,Yes,5,Yes,No phone service,Fiber optic,No internet service,Yes,Yes,No internet service,No,Yes,Month-to-month,Yes,Mailed check,112.07,563.59,3,Medium,Yes
+1506-TELCO,Male,0,No,No,51,No,No,No,No internet service,Yes,No,Yes,No internet service,No internet service,Month-to-month,No,Mailed check,71.19,3665.93,1,Low,No
+1507-TELCO,Female,1,Yes,No,21,Yes,No,No,No,Yes,Yes,No,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),72.3,1502.51,0,Medium,No
+1508-TELCO,Male,0,Yes,No,12,Yes,No,Fiber optic,No,No,Yes,Yes,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),96.71,1144.05,1,Medium,Yes
+1509-TELCO,Male,0,Yes,No,50,No,No phone service,DSL,No internet service,No internet service,No internet service,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),49.88,2542.55,0,Medium,No
+1510-TELCO,Female,0,No,Yes,4,Yes,No,Fiber optic,No internet service,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,66.68,268.9,1,Medium,Yes
+1511-TELCO,Male,1,Yes,No,42,Yes,Yes,Fiber optic,No,No,No internet service,Yes,No,No internet service,Month-to-month,Yes,Mailed check,115.6,4819.27,3,Medium,Yes
+1512-TELCO,Female,1,Yes,No,38,Yes,No,DSL,No,Yes,No internet service,Yes,No internet service,Yes,Two year,No,Credit card (automatic),85.8,3232.37,1,Medium,No
+1513-TELCO,Male,0,No,No,25,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),33.7,840.69,2,High,No
+1514-TELCO,Male,0,No,No,14,Yes,No phone service,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,31.64,397.21,2,Medium,Yes
+1515-TELCO,Female,1,Yes,No,32,Yes,No,DSL,No internet service,No,Yes,No internet service,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),38.78,1237.21,2,Low,No
+1516-TELCO,Male,0,Yes,Yes,11,No,Yes,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Credit card (automatic),95.3,1040.19,1,Medium,Yes
+1517-TELCO,Male,0,Yes,No,61,No,No phone service,DSL,No internet service,Yes,No,No,Yes,Yes,One year,Yes,Mailed check,47.94,2952.27,2,Medium,No
+1518-TELCO,Male,1,No,No,18,Yes,Yes,No,Yes,No,Yes,No,No internet service,No,Month-to-month,Yes,Mailed check,20.4,352.69,1,Medium,No
+1519-TELCO,Male,0,Yes,No,27,Yes,No phone service,DSL,Yes,No,No,Yes,No internet service,No,Two year,No,Mailed check,113.14,3103.03,0,Low,No
+1520-TELCO,Male,0,Yes,No,55,Yes,No phone service,DSL,No internet service,No internet service,No,No internet service,No,Yes,One year,Yes,Mailed check,35.31,1910.13,0,Medium,No
+1521-TELCO,Female,0,Yes,Yes,54,Yes,No,Fiber optic,Yes,No internet service,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),19.21,1046.44,3,High,Yes
+1522-TELCO,Male,1,No,Yes,21,Yes,Yes,DSL,No,No internet service,Yes,No,No internet service,Yes,One year,Yes,Mailed check,42.08,842.65,2,Medium,No
+1523-TELCO,Female,1,No,No,44,Yes,No phone service,DSL,No internet service,No,No internet service,No internet service,No internet service,No,Two year,Yes,Credit card (automatic),41.87,1865.67,1,Medium,No
+1524-TELCO,Male,1,Yes,No,5,Yes,No,DSL,No,No,Yes,No internet service,No,No,One year,Yes,Bank transfer (automatic),60.66,352.78,0,High,No
+1525-TELCO,Female,0,Yes,Yes,41,Yes,No phone service,Fiber optic,No,Yes,No,No internet service,Yes,Yes,Month-to-month,Yes,Mailed check,110.75,4572.66,2,High,Yes
+1526-TELCO,Female,1,No,Yes,59,No,No phone service,Fiber optic,Yes,No internet service,No internet service,Yes,No internet service,No,Month-to-month,No,Bank transfer (automatic),106.61,6295.56,1,Medium,Yes
+1527-TELCO,Male,1,No,No,54,Yes,No phone service,Fiber optic,No,Yes,No,No internet service,No,No internet service,Month-to-month,No,Credit card (automatic),64.17,3463.65,1,Medium,Yes
+1528-TELCO,Male,0,No,Yes,22,Yes,No phone service,Fiber optic,No internet service,Yes,No internet service,Yes,No,No,Month-to-month,Yes,Electronic check,59.55,1343.6,1,High,Yes
+1529-TELCO,Male,0,No,No,65,Yes,No phone service,No,No,Yes,Yes,No,No,No,One year,Yes,Bank transfer (automatic),74.03,4855.55,2,Medium,No
+1530-TELCO,Female,0,No,No,64,Yes,No phone service,Fiber optic,No,Yes,Yes,Yes,No,No,Two year,No,Mailed check,42.72,2783.0,3,Low,No
+1531-TELCO,Male,0,No,No,71,Yes,No,DSL,No,No internet service,Yes,No internet service,No internet service,No internet service,One year,No,Electronic check,23.49,1657.44,3,Medium,No
+1532-TELCO,Female,0,No,Yes,4,Yes,No phone service,DSL,No,Yes,No,Yes,Yes,No internet service,Two year,No,Bank transfer (automatic),112.64,499.65,0,Medium,No
+1533-TELCO,Female,0,No,Yes,65,Yes,Yes,Fiber optic,No,No,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Credit card (automatic),37.01,2371.24,2,High,Yes
+1534-TELCO,Female,0,No,No,15,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),38.19,548.2,3,Low,No
+1535-TELCO,Male,0,Yes,No,22,Yes,Yes,DSL,No internet service,No,No internet service,No,No internet service,Yes,One year,No,Credit card (automatic),65.73,1404.96,3,Low,No
+1536-TELCO,Male,0,Yes,No,47,Yes,No phone service,Fiber optic,Yes,No internet service,Yes,Yes,No,No internet service,Month-to-month,No,Bank transfer (automatic),67.66,3157.19,2,High,Yes
+1537-TELCO,Female,0,Yes,Yes,46,Yes,Yes,DSL,No internet service,Yes,No,No,No,Yes,One year,Yes,Credit card (automatic),20.1,951.39,1,High,No
+1538-TELCO,Female,0,No,No,14,No,No phone service,Fiber optic,No internet service,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,No,Bank transfer (automatic),33.12,498.97,2,Medium,Yes
+1539-TELCO,Male,0,Yes,No,50,Yes,No phone service,Fiber optic,No internet service,Yes,No,No,No,Yes,One year,No,Mailed check,56.25,2840.39,2,Medium,No
+1540-TELCO,Female,0,No,No,20,No,No,DSL,No internet service,No internet service,Yes,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,86.96,1752.31,1,Medium,Yes
+1541-TELCO,Male,0,No,No,50,Yes,No,Fiber optic,No internet service,No internet service,No,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),41.21,2061.9,1,Medium,Yes
+1542-TELCO,Female,0,Yes,No,33,No,No phone service,DSL,No,Yes,No,No,No internet service,No internet service,One year,Yes,Bank transfer (automatic),60.76,2025.95,1,High,No
+1543-TELCO,Male,0,No,No,59,Yes,No,Fiber optic,Yes,No internet service,No internet service,No,Yes,No internet service,One year,Yes,Electronic check,74.26,4370.42,3,Low,No
+1544-TELCO,Female,1,Yes,Yes,43,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),107.55,4658.78,1,Low,Yes
+1545-TELCO,Male,0,Yes,No,12,Yes,No,No,No,No,No internet service,Yes,No,Yes,Month-to-month,Yes,Mailed check,51.02,629.96,0,Low,No
+1546-TELCO,Female,0,Yes,Yes,40,Yes,No,DSL,No internet service,No,No internet service,No,No,No,Month-to-month,No,Mailed check,31.67,1286.58,1,Medium,No
+1547-TELCO,Male,0,No,No,20,Yes,Yes,No,Yes,No,Yes,No,No,No,One year,No,Electronic check,67.42,1351.99,5,Low,No
+1548-TELCO,Male,1,Yes,No,38,Yes,No,Fiber optic,No,No internet service,No,No,No internet service,No,Two year,Yes,Bank transfer (automatic),93.3,3583.92,0,Low,No
+1549-TELCO,Female,0,No,Yes,3,Yes,No phone service,Fiber optic,No,No,No internet service,No,No,No,Two year,Yes,Bank transfer (automatic),29.29,63.07,0,High,Yes
+1550-TELCO,Female,1,Yes,No,28,Yes,Yes,DSL,Yes,Yes,Yes,No internet service,No,No internet service,Month-to-month,No,Electronic check,60.93,1694.15,1,Low,No
+1551-TELCO,Male,0,Yes,Yes,56,Yes,No phone service,No,Yes,No,No,No,Yes,No,One year,No,Credit card (automatic),20.04,1150.0,3,High,No
+1552-TELCO,Female,1,Yes,No,13,Yes,Yes,DSL,No internet service,No,No internet service,No,No,No internet service,Month-to-month,No,Bank transfer (automatic),21.62,280.33,1,Medium,No
+1553-TELCO,Male,0,No,No,66,Yes,No phone service,DSL,No internet service,No internet service,No internet service,No,No,Yes,One year,Yes,Bank transfer (automatic),66.79,4447.06,1,Medium,No
+1554-TELCO,Female,1,No,Yes,37,Yes,No phone service,Fiber optic,Yes,Yes,No internet service,No,No,No,Month-to-month,Yes,Credit card (automatic),48.22,1768.78,1,Low,Yes
+1555-TELCO,Male,0,No,No,49,Yes,No,DSL,No internet service,No internet service,No,No internet service,No,Yes,Month-to-month,Yes,Credit card (automatic),103.18,5042.75,0,Low,Yes
+1556-TELCO,Male,0,Yes,No,66,Yes,No phone service,DSL,No,No internet service,No internet service,Yes,Yes,Yes,One year,No,Electronic check,78.77,5237.69,1,Medium,No
+1557-TELCO,Male,0,Yes,Yes,36,Yes,No,No,No internet service,Yes,No,Yes,No,No internet service,Month-to-month,Yes,Electronic check,63.87,2295.76,1,Medium,No
+1558-TELCO,Male,0,No,Yes,54,Yes,Yes,No,No internet service,No internet service,No internet service,Yes,Yes,No,One year,No,Electronic check,59.25,3201.11,1,High,No
+1559-TELCO,Male,0,No,No,26,No,No phone service,Fiber optic,No,Yes,Yes,Yes,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),68.22,1757.0,1,High,No
+1560-TELCO,Male,1,No,No,72,Yes,No phone service,No,No internet service,No,No internet service,Yes,No,Yes,Month-to-month,No,Electronic check,22.31,1583.99,1,Medium,No
+1561-TELCO,Female,1,No,No,40,Yes,Yes,Fiber optic,No,Yes,Yes,No internet service,No,No,Month-to-month,No,Bank transfer (automatic),107.98,4334.79,0,Medium,Yes
+1562-TELCO,Female,0,No,Yes,43,Yes,Yes,DSL,No internet service,Yes,Yes,Yes,No,Yes,Two year,Yes,Mailed check,118.58,5060.92,1,High,No
+1563-TELCO,Female,0,No,Yes,22,Yes,No phone service,Fiber optic,Yes,Yes,Yes,No internet service,Yes,Yes,One year,No,Credit card (automatic),36.49,840.71,1,Medium,No
+1564-TELCO,Male,0,Yes,No,20,Yes,Yes,Fiber optic,No internet service,No internet service,No,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),30.35,634.92,1,High,Yes
+1565-TELCO,Male,0,No,Yes,8,Yes,No,No,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,32.68,230.51,1,High,Yes
+1566-TELCO,Male,0,Yes,Yes,29,Yes,Yes,DSL,Yes,Yes,No internet service,Yes,No internet service,No,One year,Yes,Electronic check,84.68,2475.12,4,Low,No
+1567-TELCO,Male,0,Yes,Yes,40,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No internet service,One year,Yes,Bank transfer (automatic),84.72,3399.06,0,Medium,No
+1568-TELCO,Female,0,No,No,30,Yes,No phone service,DSL,Yes,No,Yes,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),103.47,3072.55,0,Medium,Yes
+1569-TELCO,Female,0,No,No,55,Yes,No,DSL,Yes,Yes,No,No internet service,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),93.81,5136.87,1,Medium,Yes
+1570-TELCO,Male,0,Yes,No,16,Yes,Yes,DSL,No,No internet service,No,Yes,Yes,No,Two year,No,Credit card (automatic),63.44,1005.94,0,Medium,No
+1571-TELCO,Female,0,No,No,46,Yes,No,No,No,Yes,No,No,No,Yes,One year,Yes,Electronic check,79.84,3692.56,1,High,No
+1572-TELCO,Female,0,No,No,62,Yes,No,No,No,Yes,No internet service,No internet service,No,Yes,Two year,No,Bank transfer (automatic),87.42,5433.91,0,Medium,No
+1573-TELCO,Male,0,Yes,No,7,Yes,No,Fiber optic,Yes,No,Yes,No,No internet service,Yes,One year,No,Bank transfer (automatic),69.78,491.68,2,Low,Yes
+1574-TELCO,Female,1,Yes,Yes,45,No,No phone service,Fiber optic,No internet service,Yes,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),66.05,2999.09,2,Low,No
+1575-TELCO,Male,0,Yes,No,59,Yes,Yes,DSL,No,No internet service,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,83.08,4927.51,1,Medium,Yes
+1576-TELCO,Female,0,No,No,56,Yes,No phone service,DSL,No internet service,Yes,No,No internet service,Yes,No,One year,Yes,Bank transfer (automatic),74.28,4171.47,1,Medium,No
+1577-TELCO,Male,0,Yes,No,48,Yes,Yes,DSL,No internet service,No internet service,Yes,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,82.97,4011.26,0,Medium,Yes
+1578-TELCO,Male,0,No,No,27,Yes,Yes,Fiber optic,Yes,No,No,No internet service,No,No,One year,No,Bank transfer (automatic),79.84,2139.11,0,Medium,No
+1579-TELCO,Male,1,Yes,No,53,Yes,No phone service,Fiber optic,Yes,Yes,No,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),90.53,4836.21,3,Low,Yes
+1580-TELCO,Male,0,Yes,Yes,35,Yes,No,Fiber optic,Yes,No,No internet service,No internet service,No,No,Month-to-month,Yes,Bank transfer (automatic),82.85,2911.24,3,Low,Yes
+1581-TELCO,Female,0,Yes,No,51,Yes,No,DSL,No,Yes,Yes,No,No internet service,No internet service,Two year,Yes,Mailed check,70.48,3626.72,1,Medium,No
+1582-TELCO,Male,0,No,No,37,Yes,Yes,DSL,Yes,No internet service,No internet service,No,No,No internet service,Two year,Yes,Bank transfer (automatic),86.77,3215.12,0,Medium,No
+1583-TELCO,Male,1,No,No,57,Yes,No phone service,DSL,No,No,Yes,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,63.42,3586.78,3,Medium,Yes
+1584-TELCO,Male,1,Yes,No,8,No,No,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),42.54,344.56,2,High,Yes
+1585-TELCO,Female,0,Yes,No,20,Yes,No,No,No,No internet service,Yes,No,Yes,No internet service,Month-to-month,Yes,Mailed check,18.39,354.91,0,High,No
+1586-TELCO,Male,0,Yes,Yes,53,Yes,Yes,Fiber optic,No,No,No internet service,No,No internet service,Yes,Month-to-month,No,Mailed check,74.53,3969.84,3,Low,Yes
+1587-TELCO,Female,0,No,No,12,Yes,Yes,No,Yes,Yes,No internet service,Yes,No internet service,No internet service,Two year,Yes,Electronic check,77.61,928.9,0,Medium,No
+1588-TELCO,Male,1,Yes,Yes,49,Yes,No phone service,Fiber optic,No,No,No internet service,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),115.94,5714.67,2,Medium,Yes
+1589-TELCO,Female,0,No,No,17,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No,Yes,No,Two year,Yes,Electronic check,54.58,945.67,2,High,No
+1590-TELCO,Female,1,Yes,No,64,Yes,No,DSL,Yes,No internet service,No,No internet service,No,Yes,Month-to-month,Yes,Electronic check,57.86,3721.49,0,High,No
+1591-TELCO,Male,0,Yes,No,42,Yes,No,No,No,No internet service,No,Yes,Yes,No internet service,One year,Yes,Mailed check,38.53,1589.98,2,Low,No
+1592-TELCO,Female,0,Yes,No,29,Yes,No,Fiber optic,Yes,No,No,No internet service,Yes,No internet service,One year,Yes,Bank transfer (automatic),25.34,783.28,3,Low,No
+1593-TELCO,Male,0,Yes,No,19,Yes,No,DSL,No internet service,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),95.92,1856.65,1,Medium,Yes
+1594-TELCO,Male,0,Yes,Yes,11,Yes,No phone service,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),43.34,505.64,0,Medium,Yes
+1595-TELCO,Male,0,Yes,No,50,Yes,No phone service,Fiber optic,Yes,No internet service,Yes,No internet service,No,No,Two year,Yes,Credit card (automatic),79.44,3955.02,1,Medium,No
+1596-TELCO,Female,0,No,Yes,71,No,Yes,Fiber optic,No,Yes,No internet service,Yes,No,No internet service,One year,Yes,Credit card (automatic),87.37,6206.83,3,Low,Yes
+1597-TELCO,Female,0,Yes,No,58,Yes,Yes,No,No,No internet service,Yes,No internet service,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),65.61,3769.09,3,Medium,Yes
+1598-TELCO,Male,0,No,Yes,34,Yes,Yes,Fiber optic,Yes,No,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,106.32,3618.73,5,Medium,Yes
+1599-TELCO,Male,0,Yes,Yes,20,Yes,No phone service,Fiber optic,No,Yes,No,No,Yes,No internet service,Month-to-month,No,Electronic check,62.85,1221.59,2,Low,Yes
+1600-TELCO,Female,0,Yes,No,50,Yes,No,DSL,No internet service,Yes,No internet service,Yes,No,No internet service,Month-to-month,No,Bank transfer (automatic),46.88,2349.3,1,Low,No
+1601-TELCO,Male,1,No,Yes,10,Yes,Yes,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Electronic check,108.3,1097.87,2,Medium,Yes
+1602-TELCO,Male,1,Yes,No,32,Yes,No,DSL,No,No internet service,No,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),104.84,3343.9,3,Medium,Yes
+1603-TELCO,Male,1,No,No,52,Yes,Yes,DSL,Yes,No internet service,No internet service,No,Yes,No,Two year,Yes,Bank transfer (automatic),34.74,1806.33,2,Medium,No
+1604-TELCO,Female,1,No,Yes,15,Yes,Yes,Fiber optic,No internet service,No,No internet service,Yes,Yes,No,One year,No,Bank transfer (automatic),20.86,350.47,2,Low,No
+1605-TELCO,Female,0,Yes,No,3,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),27.29,42.73,1,Low,Yes
+1606-TELCO,Female,0,No,Yes,37,Yes,Yes,DSL,Yes,No internet service,No,Yes,No internet service,No,One year,No,Mailed check,47.05,1770.02,1,Medium,No
+1607-TELCO,Male,0,No,Yes,40,Yes,Yes,No,No,No,No internet service,No internet service,No internet service,Yes,Two year,No,Bank transfer (automatic),115.96,4605.48,1,Medium,No
+1608-TELCO,Male,0,Yes,No,72,Yes,No,DSL,No internet service,No internet service,Yes,No,No internet service,No,One year,No,Electronic check,74.38,5309.03,3,Low,No
+1609-TELCO,Male,0,No,Yes,40,Yes,Yes,DSL,Yes,Yes,Yes,No internet service,No,No internet service,One year,Yes,Electronic check,55.76,2198.96,0,Medium,No
+1610-TELCO,Female,0,Yes,No,56,Yes,No,DSL,Yes,No internet service,No internet service,No,No,No internet service,Two year,No,Electronic check,107.57,6050.42,0,Low,No
+1611-TELCO,Male,0,Yes,Yes,23,Yes,No phone service,Fiber optic,No internet service,Yes,No,Yes,Yes,No internet service,One year,Yes,Electronic check,63.79,1457.68,3,Low,No
+1612-TELCO,Male,0,Yes,Yes,11,Yes,Yes,DSL,No,No,No,Yes,No internet service,Yes,Month-to-month,Yes,Mailed check,49.93,586.48,3,Low,Yes
+1613-TELCO,Male,0,Yes,No,64,Yes,No,Fiber optic,No internet service,No,No,No,Yes,No,One year,Yes,Credit card (automatic),112.84,7224.23,3,Low,Yes
+1614-TELCO,Male,0,No,No,8,Yes,No phone service,Fiber optic,Yes,No internet service,No internet service,No,No internet service,No,Two year,No,Credit card (automatic),103.63,781.27,1,Medium,Yes
+1615-TELCO,Female,0,Yes,Yes,56,Yes,No phone service,No,No internet service,Yes,No internet service,No,Yes,Yes,One year,Yes,Bank transfer (automatic),103.04,5791.91,1,Medium,No
+1616-TELCO,Female,0,Yes,No,60,Yes,No phone service,DSL,No,Yes,Yes,Yes,No,Yes,One year,Yes,Bank transfer (automatic),69.73,4144.82,0,High,No
+1617-TELCO,Male,1,No,Yes,10,No,No,DSL,Yes,Yes,No,No,No internet service,Yes,One year,Yes,Electronic check,97.59,1004.84,1,Low,Yes
+1618-TELCO,Female,0,Yes,No,39,Yes,Yes,DSL,No,No internet service,Yes,No,No,Yes,Two year,No,Electronic check,36.28,1381.73,0,Low,No
+1619-TELCO,Female,0,Yes,No,28,Yes,Yes,Fiber optic,No internet service,Yes,Yes,No internet service,No internet service,Yes,Month-to-month,No,Credit card (automatic),75.86,2108.62,1,Medium,Yes
+1620-TELCO,Male,1,No,No,49,Yes,No,DSL,No internet service,Yes,No,No,Yes,No internet service,One year,No,Credit card (automatic),117.13,5765.5,3,High,No
+1621-TELCO,Male,1,No,No,36,Yes,Yes,No,No,Yes,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Electronic check,47.49,1755.06,3,Medium,Yes
+1622-TELCO,Female,1,No,No,13,Yes,No,Fiber optic,No internet service,Yes,No internet service,No internet service,No,Yes,One year,Yes,Bank transfer (automatic),98.08,1262.18,2,Medium,No
+1623-TELCO,Male,0,No,No,36,No,Yes,Fiber optic,No,No internet service,Yes,No internet service,No internet service,No internet service,One year,Yes,Mailed check,67.54,2464.38,0,Medium,No
+1624-TELCO,Female,0,No,No,26,Yes,No phone service,Fiber optic,No internet service,No internet service,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,22.25,547.58,2,Low,Yes
+1625-TELCO,Male,0,No,No,4,Yes,Yes,DSL,No,Yes,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),94.93,410.44,1,High,Yes
+1626-TELCO,Female,0,No,Yes,64,Yes,No,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Credit card (automatic),35.19,2267.91,1,Medium,No
+1627-TELCO,Male,0,Yes,No,38,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),81.71,3074.25,2,High,Yes
+1628-TELCO,Female,0,No,No,22,Yes,No phone service,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,26.86,571.17,2,Medium,Yes
+1629-TELCO,Female,0,No,No,2,Yes,No,DSL,No,Yes,Yes,Yes,No internet service,Yes,Two year,No,Mailed check,113.41,190.0,3,Medium,Yes
+1630-TELCO,Female,0,No,No,31,Yes,Yes,DSL,No internet service,Yes,No internet service,Yes,No,No,Month-to-month,Yes,Electronic check,47.57,1462.97,0,Low,No
+1631-TELCO,Male,0,Yes,No,11,Yes,Yes,No,No internet service,No,No internet service,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),41.01,421.47,1,Medium,Yes
+1632-TELCO,Female,0,Yes,Yes,46,Yes,No phone service,DSL,No internet service,No,No internet service,Yes,Yes,Yes,Two year,No,Credit card (automatic),31.23,1450.98,0,Low,No
+1633-TELCO,Female,0,No,Yes,62,Yes,No,No,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,113.32,7075.29,3,Medium,Yes
+1634-TELCO,Male,0,No,No,69,Yes,No phone service,Fiber optic,No,No internet service,No,No internet service,No,No,Month-to-month,No,Mailed check,89.8,6147.4,1,Medium,Yes
+1635-TELCO,Male,0,No,No,64,Yes,Yes,DSL,No,No internet service,No internet service,No,No internet service,No internet service,One year,Yes,Electronic check,92.79,5942.65,0,High,No
+1636-TELCO,Female,1,Yes,No,10,Yes,No phone service,DSL,No,Yes,No internet service,No,No,No,One year,No,Mailed check,68.44,691.77,0,Medium,No
+1637-TELCO,Female,0,Yes,No,40,Yes,No,DSL,Yes,Yes,Yes,No internet service,No,No,Two year,Yes,Bank transfer (automatic),65.96,2679.82,1,Medium,No
+1638-TELCO,Male,0,No,No,24,Yes,No phone service,Fiber optic,No,No,Yes,No internet service,Yes,Yes,Two year,Yes,Mailed check,29.31,704.04,2,Low,No
+1639-TELCO,Male,0,Yes,No,44,Yes,No,Fiber optic,No internet service,No,No,Yes,No internet service,Yes,One year,No,Electronic check,74.51,3282.81,0,Medium,No
+1640-TELCO,Male,0,No,Yes,60,Yes,No,Fiber optic,Yes,No internet service,No,Yes,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),43.07,2581.37,3,Low,Yes
+1641-TELCO,Male,0,Yes,Yes,62,Yes,Yes,No,No internet service,Yes,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Mailed check,116.45,7196.79,1,Medium,Yes
+1642-TELCO,Male,0,Yes,No,17,Yes,Yes,Fiber optic,No,No,No internet service,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),98.31,1626.87,3,High,Yes
+1643-TELCO,Female,0,No,No,65,Yes,Yes,DSL,Yes,No internet service,Yes,No,No internet service,No,Month-to-month,No,Mailed check,59.76,3875.27,1,Medium,No
+1644-TELCO,Male,0,No,Yes,57,Yes,No,DSL,No,No internet service,No,No,Yes,No,One year,Yes,Bank transfer (automatic),33.46,1862.48,0,Low,No
+1645-TELCO,Female,1,No,No,55,Yes,No phone service,No,Yes,No internet service,No,Yes,Yes,Yes,One year,No,Electronic check,97.18,5349.95,3,Medium,No
+1646-TELCO,Female,0,No,No,53,Yes,No,DSL,No internet service,No,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),30.52,1598.29,2,High,No
+1647-TELCO,Female,0,Yes,No,56,Yes,Yes,DSL,No,No,Yes,Yes,No internet service,No,Two year,No,Electronic check,37.28,2091.04,1,Medium,No
+1648-TELCO,Male,1,Yes,No,9,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No internet service,Month-to-month,Yes,Mailed check,39.51,319.02,2,Low,Yes
+1649-TELCO,Female,1,Yes,No,22,Yes,No phone service,Fiber optic,Yes,Yes,No,Yes,No,No internet service,Month-to-month,Yes,Mailed check,74.22,1676.1,2,High,Yes
+1650-TELCO,Female,0,No,Yes,13,Yes,Yes,No,Yes,No internet service,No internet service,No internet service,No,No internet service,One year,No,Bank transfer (automatic),97.35,1305.0,3,High,No
+1651-TELCO,Male,0,Yes,No,48,Yes,Yes,Fiber optic,No,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),49.84,2361.32,1,Low,Yes
+1652-TELCO,Female,0,No,No,18,Yes,Yes,DSL,Yes,No,No,No internet service,Yes,No,Month-to-month,Yes,Mailed check,26.76,466.02,1,High,No
+1653-TELCO,Female,0,Yes,Yes,40,Yes,No phone service,No,No,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),64.94,2608.95,0,Medium,No
+1654-TELCO,Male,0,No,No,17,Yes,No,DSL,Yes,Yes,No,Yes,No internet service,No,Month-to-month,Yes,Credit card (automatic),93.44,1548.05,2,Medium,Yes
+1655-TELCO,Female,0,No,No,15,Yes,Yes,DSL,No internet service,Yes,Yes,No,No,No internet service,One year,Yes,Bank transfer (automatic),40.53,593.41,4,Medium,No
+1656-TELCO,Female,0,Yes,No,15,Yes,No phone service,Fiber optic,Yes,Yes,Yes,No internet service,Yes,No,Two year,Yes,Mailed check,40.35,580.36,1,High,No
+1657-TELCO,Female,1,No,No,63,Yes,Yes,DSL,No internet service,No,No internet service,No internet service,No internet service,No,Month-to-month,No,Credit card (automatic),113.45,7188.9,3,Medium,Yes
+1658-TELCO,Male,1,No,Yes,39,Yes,No phone service,Fiber optic,Yes,No internet service,No,No internet service,No,No,Month-to-month,Yes,Mailed check,114.14,4486.71,1,Low,Yes
+1659-TELCO,Male,0,Yes,No,13,Yes,Yes,DSL,Yes,Yes,Yes,No,No internet service,No,One year,Yes,Electronic check,117.79,1539.25,1,High,No
+1660-TELCO,Male,0,No,No,32,Yes,No phone service,Fiber optic,No,Yes,No,No internet service,No,No,Two year,Yes,Credit card (automatic),99.42,3183.47,2,Low,No
+1661-TELCO,Female,0,No,No,9,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),37.16,377.51,2,Medium,Yes
+1662-TELCO,Female,0,No,Yes,40,Yes,No,Fiber optic,Yes,Yes,No internet service,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),39.55,1625.24,0,Medium,Yes
+1663-TELCO,Male,0,Yes,No,20,Yes,Yes,No,No internet service,No internet service,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),52.44,1095.73,3,Low,No
+1664-TELCO,Female,0,Yes,No,63,Yes,No phone service,DSL,Yes,No,Yes,No internet service,No,No,One year,No,Mailed check,50.22,3126.4,1,Low,No
+1665-TELCO,Female,0,No,Yes,44,Yes,Yes,Fiber optic,No,Yes,No,Yes,No internet service,Yes,Month-to-month,Yes,Electronic check,114.38,4998.78,3,High,Yes
+1666-TELCO,Male,0,Yes,Yes,38,Yes,No,Fiber optic,No internet service,Yes,No,Yes,No internet service,No,One year,Yes,Electronic check,97.55,3724.57,3,Medium,Yes
+1667-TELCO,Male,0,No,No,60,Yes,Yes,DSL,No,No,No internet service,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),91.01,5464.74,2,Medium,Yes
+1668-TELCO,Female,0,No,No,71,Yes,No phone service,Fiber optic,No,No,No internet service,Yes,No,No,Month-to-month,No,Bank transfer (automatic),36.94,2574.59,2,Medium,Yes
+1669-TELCO,Female,0,No,No,48,Yes,No phone service,Fiber optic,No,Yes,No internet service,No internet service,Yes,No,Month-to-month,No,Mailed check,109.66,5219.88,1,Medium,Yes
+1670-TELCO,Female,0,No,No,18,Yes,No,DSL,No,No internet service,No internet service,No internet service,No,No internet service,Two year,No,Bank transfer (automatic),101.45,1864.91,2,Medium,No
+1671-TELCO,Male,1,No,No,16,Yes,No phone service,Fiber optic,No internet service,No,No internet service,Yes,No,No,Month-to-month,Yes,Mailed check,34.7,592.09,2,Medium,Yes
+1672-TELCO,Male,0,Yes,No,55,Yes,Yes,DSL,Yes,No internet service,No internet service,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),105.8,5804.73,2,Medium,Yes
+1673-TELCO,Male,0,No,Yes,39,Yes,Yes,Fiber optic,No,Yes,No,Yes,No internet service,No internet service,Month-to-month,Yes,Electronic check,45.61,1817.9,1,High,Yes
+1674-TELCO,Male,0,Yes,No,68,Yes,Yes,DSL,No internet service,No internet service,No internet service,Yes,Yes,No internet service,Two year,Yes,Credit card (automatic),26.38,1803.21,1,Medium,No
+1675-TELCO,Female,0,Yes,Yes,59,Yes,No phone service,No,No,Yes,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),84.26,5001.93,2,Low,Yes
+1676-TELCO,Male,0,No,No,62,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,83.96,5198.26,1,High,Yes
+1677-TELCO,Male,0,No,Yes,13,Yes,Yes,Fiber optic,No internet service,Yes,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Electronic check,27.79,322.61,4,High,Yes
+1678-TELCO,Male,0,Yes,Yes,6,Yes,Yes,Fiber optic,No internet service,Yes,No,No,No internet service,No internet service,One year,Yes,Credit card (automatic),50.29,295.11,2,Low,Yes
+1679-TELCO,Male,0,Yes,No,60,Yes,No,No,Yes,No internet service,No,No internet service,No,Yes,Month-to-month,Yes,Mailed check,118.03,7077.53,3,High,Yes
+1680-TELCO,Male,1,Yes,Yes,14,Yes,No phone service,Fiber optic,No internet service,Yes,No internet service,Yes,Yes,No,Month-to-month,Yes,Electronic check,86.43,1215.11,1,Medium,Yes
+1681-TELCO,Female,0,No,No,54,Yes,No phone service,DSL,Yes,Yes,No,Yes,No internet service,No,Month-to-month,Yes,Mailed check,91.62,4908.04,0,Low,Yes
+1682-TELCO,Female,0,Yes,Yes,4,Yes,No phone service,Fiber optic,No internet service,No internet service,No internet service,Yes,Yes,No,Two year,No,Credit card (automatic),39.65,207.74,2,Low,No
+1683-TELCO,Male,1,No,No,39,Yes,No,No,No internet service,No,No internet service,No internet service,No internet service,No,One year,No,Credit card (automatic),26.17,995.04,1,Medium,No
+1684-TELCO,Female,0,No,No,72,Yes,No phone service,Fiber optic,Yes,No internet service,No internet service,No,No,No,One year,No,Mailed check,46.08,3287.62,3,High,No
+1685-TELCO,Male,1,No,Yes,25,Yes,No,Fiber optic,Yes,No internet service,Yes,No,No,No internet service,Two year,No,Credit card (automatic),43.26,1084.18,3,Low,No
+1686-TELCO,Male,0,Yes,Yes,32,No,No,No,No internet service,No internet service,No internet service,Yes,Yes,No,Two year,Yes,Electronic check,41.82,1341.96,0,Medium,No
+1687-TELCO,Female,0,No,No,59,Yes,No phone service,No,No internet service,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic),37.62,2213.56,0,Medium,No
+1688-TELCO,Female,0,No,No,63,Yes,Yes,No,Yes,Yes,No internet service,Yes,No internet service,No internet service,Two year,Yes,Credit card (automatic),76.01,4815.82,0,Medium,No
+1689-TELCO,Male,0,No,No,38,Yes,Yes,DSL,Yes,Yes,No internet service,Yes,No,No internet service,Month-to-month,Yes,Electronic check,51.22,1948.03,5,Low,Yes
+1690-TELCO,Male,0,No,No,53,Yes,No phone service,Fiber optic,No internet service,No,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,100.69,5347.54,4,Low,Yes
+1691-TELCO,Male,0,No,No,67,No,No phone service,Fiber optic,No internet service,Yes,Yes,Yes,No internet service,Yes,Two year,Yes,Credit card (automatic),36.74,2483.95,3,Medium,No
+1692-TELCO,Female,0,Yes,Yes,28,Yes,No,Fiber optic,No internet service,No,No,No internet service,No,Yes,Month-to-month,No,Mailed check,64.95,1771.1,1,High,Yes
+1693-TELCO,Male,0,No,No,3,Yes,No phone service,Fiber optic,Yes,Yes,Yes,Yes,No internet service,No,Month-to-month,No,Electronic check,19.62,65.92,1,Medium,Yes
+1694-TELCO,Male,0,No,No,22,Yes,No,DSL,No internet service,No internet service,No,No,No internet service,No,Month-to-month,Yes,Mailed check,66.66,1504.94,2,Medium,No
+1695-TELCO,Male,1,Yes,No,38,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,No,One year,No,Mailed check,23.86,858.42,1,Medium,No
+1696-TELCO,Female,1,No,No,72,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),116.51,8379.24,0,Medium,Yes
+1697-TELCO,Male,1,Yes,No,72,Yes,Yes,DSL,No internet service,No,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic),97.7,7077.02,1,High,No
+1698-TELCO,Male,0,No,No,62,Yes,No phone service,Fiber optic,Yes,Yes,No internet service,No internet service,No,No,Two year,Yes,Credit card (automatic),67.51,4170.94,1,High,No
+1699-TELCO,Female,0,Yes,No,57,Yes,No,DSL,No,No internet service,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),26.95,1532.02,0,Low,No
+1700-TELCO,Male,0,Yes,No,6,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),77.79,514.89,2,Medium,Yes
+1701-TELCO,Male,0,No,No,32,Yes,No,DSL,No internet service,Yes,No internet service,Yes,No,Yes,Two year,No,Bank transfer (automatic),94.51,2994.25,3,Medium,No
+1702-TELCO,Female,0,No,Yes,10,Yes,No phone service,Fiber optic,No,Yes,No internet service,No,No,No,Month-to-month,Yes,Mailed check,37.42,330.73,2,Medium,Yes
+1703-TELCO,Male,0,No,Yes,3,Yes,No phone service,Fiber optic,No,No internet service,No,No internet service,No,Yes,Month-to-month,No,Mailed check,75.35,261.99,6,Medium,Yes
+1704-TELCO,Female,0,Yes,No,59,Yes,Yes,Fiber optic,No internet service,No,No,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),100.08,5941.57,2,High,Yes
+1705-TELCO,Female,0,Yes,No,49,Yes,No phone service,Fiber optic,No internet service,No internet service,No,No internet service,No internet service,No internet service,One year,No,Electronic check,95.46,4674.75,2,High,No
+1706-TELCO,Male,0,Yes,Yes,59,Yes,Yes,No,No internet service,No,Yes,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),98.95,5839.47,5,Medium,Yes
+1707-TELCO,Male,0,No,Yes,31,No,No,DSL,Yes,No,No,Yes,Yes,No internet service,Month-to-month,Yes,Electronic check,106.62,3338.8,2,High,Yes
+1708-TELCO,Male,0,Yes,Yes,69,Yes,Yes,DSL,Yes,No,Yes,No,No,No internet service,Month-to-month,Yes,Mailed check,112.49,7785.67,1,High,Yes
+1709-TELCO,Male,1,Yes,Yes,62,Yes,Yes,No,Yes,No internet service,Yes,No,Yes,No internet service,Month-to-month,No,Electronic check,59.0,3634.51,1,High,No
+1710-TELCO,Female,0,No,No,52,Yes,No,DSL,No internet service,Yes,No,No internet service,No internet service,No,One year,No,Mailed check,75.41,3873.01,2,High,No
+1711-TELCO,Male,0,Yes,No,41,Yes,Yes,No,No internet service,Yes,No,No internet service,No,No,Two year,No,Electronic check,97.71,4004.08,0,Medium,No
+1712-TELCO,Female,0,Yes,No,31,Yes,Yes,No,Yes,Yes,Yes,No,No internet service,Yes,One year,Yes,Mailed check,88.31,2773.5,3,Medium,No
+1713-TELCO,Male,0,No,No,22,Yes,No phone service,Fiber optic,No,Yes,No internet service,No internet service,Yes,No,Month-to-month,Yes,Mailed check,118.3,2642.18,3,High,Yes
+1714-TELCO,Male,0,Yes,Yes,4,Yes,No,No,Yes,Yes,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),19.62,124.1,1,High,Yes
+1715-TELCO,Male,0,No,Yes,13,Yes,Yes,DSL,No,No internet service,Yes,No internet service,No,No,Two year,Yes,Credit card (automatic),53.94,739.18,1,High,No
+1716-TELCO,Female,0,No,No,45,Yes,No,DSL,No internet service,No internet service,No,No internet service,No,Yes,Month-to-month,Yes,Credit card (automatic),46.49,2100.05,3,Low,Yes
+1717-TELCO,Male,0,No,No,42,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,Yes,No internet service,Two year,Yes,Mailed check,44.61,1868.08,3,Medium,No
+1718-TELCO,Male,0,No,No,49,Yes,Yes,Fiber optic,Yes,No internet service,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),40.61,2017.37,1,Low,Yes
+1719-TELCO,Male,0,No,Yes,20,No,No phone service,No,Yes,No internet service,No,No internet service,No internet service,No,Two year,No,Credit card (automatic),89.52,1814.38,1,Medium,No
+1720-TELCO,Male,1,Yes,No,54,Yes,No,DSL,No internet service,No internet service,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),26.77,1449.39,3,Low,Yes
+1721-TELCO,Female,0,Yes,No,36,Yes,Yes,Fiber optic,Yes,No internet service,Yes,No,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),92.78,3298.81,3,Low,Yes
+1722-TELCO,Male,0,No,No,1,Yes,No,Fiber optic,No internet service,Yes,No internet service,No,No internet service,Yes,One year,Yes,Bank transfer (automatic),87.94,130.55,0,Low,Yes
+1723-TELCO,Female,1,No,No,15,Yes,No phone service,Fiber optic,No internet service,No,No internet service,No,Yes,No internet service,One year,Yes,Credit card (automatic),43.46,647.46,1,Medium,No
+1724-TELCO,Female,0,Yes,No,17,Yes,No phone service,DSL,No,No internet service,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),43.66,728.55,3,Medium,Yes
+1725-TELCO,Female,0,No,No,24,Yes,No phone service,Fiber optic,Yes,No,Yes,Yes,Yes,No,One year,No,Electronic check,81.45,1967.76,1,Low,No
+1726-TELCO,Female,0,No,Yes,58,Yes,Yes,No,No internet service,No internet service,Yes,No internet service,No internet service,Yes,One year,Yes,Electronic check,94.85,5518.68,3,Medium,No
+1727-TELCO,Female,0,No,Yes,72,Yes,Yes,DSL,Yes,No internet service,No internet service,No,Yes,Yes,Month-to-month,Yes,Mailed check,106.34,7627.55,0,Low,Yes
+1728-TELCO,Female,1,Yes,Yes,23,Yes,No phone service,No,No,Yes,No internet service,No,No internet service,Yes,Month-to-month,No,Credit card (automatic),103.89,2423.16,1,High,Yes
+1729-TELCO,Male,0,Yes,No,46,Yes,Yes,Fiber optic,No,No,No,No,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),115.22,5279.11,3,Medium,Yes
+1730-TELCO,Female,1,No,No,72,No,No phone service,Fiber optic,Yes,Yes,No internet service,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),76.68,5489.63,0,Medium,Yes
+1731-TELCO,Female,0,No,No,8,Yes,Yes,Fiber optic,Yes,Yes,No,No internet service,No,No internet service,One year,Yes,Credit card (automatic),109.57,867.2,3,High,Yes
+1732-TELCO,Female,0,Yes,Yes,59,Yes,No phone service,DSL,No internet service,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,99.51,5894.15,0,Medium,Yes
+1733-TELCO,Male,0,Yes,No,59,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),108.16,6427.99,1,Medium,Yes
+1734-TELCO,Male,0,No,No,13,Yes,No phone service,No,No,No internet service,No internet service,No,Yes,No,Month-to-month,Yes,Credit card (automatic),19.42,283.39,2,Medium,No
+1735-TELCO,Female,0,No,No,39,Yes,No phone service,Fiber optic,No,No internet service,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),115.32,4541.51,0,High,Yes
+1736-TELCO,Male,1,Yes,No,28,Yes,Yes,No,Yes,No internet service,No,No,No,No,Month-to-month,No,Mailed check,65.84,1807.58,0,Low,No
+1737-TELCO,Female,0,Yes,No,61,No,Yes,Fiber optic,No internet service,No internet service,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),98.47,5963.79,0,High,Yes
+1738-TELCO,Female,1,Yes,No,16,Yes,Yes,DSL,Yes,No internet service,No,Yes,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),31.03,502.25,1,High,No
+1739-TELCO,Male,0,No,Yes,2,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No,No,Yes,Two year,Yes,Electronic check,58.04,95.11,2,Medium,Yes
+1740-TELCO,Female,1,Yes,No,17,Yes,Yes,No,Yes,Yes,No internet service,Yes,No,Yes,Month-to-month,No,Mailed check,45.53,806.82,1,Medium,No
+1741-TELCO,Male,0,No,Yes,30,No,Yes,DSL,No internet service,No internet service,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),47.56,1444.0,1,Medium,No
+1742-TELCO,Male,0,Yes,Yes,13,Yes,No,No,Yes,No internet service,Yes,Yes,Yes,No,Month-to-month,No,Mailed check,30.64,445.39,0,Low,No
+1743-TELCO,Female,1,Yes,Yes,13,Yes,No phone service,No,No,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),99.23,1265.47,0,Low,Yes
+1744-TELCO,Female,0,Yes,No,43,Yes,No phone service,Fiber optic,No,No,No,Yes,No,No internet service,Month-to-month,No,Electronic check,19.18,823.32,2,High,Yes
+1745-TELCO,Male,0,Yes,No,21,Yes,No phone service,DSL,No,Yes,No internet service,No,Yes,No internet service,Month-to-month,Yes,Mailed check,49.66,1042.98,2,Medium,No
+1746-TELCO,Female,0,No,No,55,Yes,No,Fiber optic,No internet service,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),35.78,1941.82,4,Medium,No
+1747-TELCO,Female,0,No,Yes,40,Yes,No phone service,DSL,Yes,Yes,Yes,No,Yes,No,Two year,No,Electronic check,77.45,3107.01,0,High,No
+1748-TELCO,Female,1,Yes,No,15,Yes,No,Fiber optic,No internet service,Yes,Yes,Yes,No,No internet service,One year,Yes,Bank transfer (automatic),43.8,651.33,5,Medium,No
+1749-TELCO,Male,0,No,No,52,Yes,No,Fiber optic,Yes,Yes,No,No internet service,Yes,No internet service,One year,Yes,Credit card (automatic),44.28,2297.23,3,Low,No
+1750-TELCO,Male,0,Yes,No,53,Yes,No,Fiber optic,No,No,Yes,No,No internet service,No,Month-to-month,Yes,Electronic check,67.33,3554.76,2,Medium,Yes
+1751-TELCO,Female,0,Yes,No,52,Yes,No phone service,Fiber optic,Yes,No internet service,Yes,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,83.85,4311.89,3,Medium,Yes
+1752-TELCO,Male,0,Yes,Yes,30,Yes,No,Fiber optic,Yes,No internet service,No,Yes,Yes,No,Two year,No,Mailed check,30.44,915.41,1,Low,No
+1753-TELCO,Male,0,Yes,No,33,Yes,No phone service,Fiber optic,Yes,No,No,No,No internet service,No internet service,One year,Yes,Credit card (automatic),35.89,1167.89,1,High,No
+1754-TELCO,Male,0,No,No,57,Yes,No phone service,Fiber optic,No internet service,No internet service,Yes,No,No,No,One year,No,Bank transfer (automatic),43.09,2406.26,2,Low,No
+1755-TELCO,Male,0,Yes,Yes,52,Yes,Yes,Fiber optic,Yes,No internet service,Yes,No,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),116.11,6018.51,3,Medium,Yes
+1756-TELCO,Male,0,Yes,No,9,Yes,Yes,Fiber optic,Yes,No internet service,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,58.16,501.3,1,Low,Yes
+1757-TELCO,Female,0,No,No,54,No,No,No,Yes,No,No internet service,No internet service,No,No internet service,Two year,Yes,Bank transfer (automatic),78.45,4225.64,2,Medium,No
+1758-TELCO,Female,0,Yes,No,1,Yes,No,Fiber optic,No internet service,No,No,No internet service,No,No internet service,Month-to-month,No,Electronic check,42.53,18.25,2,Medium,Yes
+1759-TELCO,Female,0,Yes,Yes,44,Yes,No phone service,Fiber optic,No internet service,No internet service,No internet service,No,Yes,Yes,Month-to-month,No,Mailed check,67.54,2972.53,1,Medium,Yes
+1760-TELCO,Male,0,Yes,Yes,9,Yes,No,Fiber optic,No internet service,No internet service,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),25.7,250.54,3,High,Yes
+1761-TELCO,Male,0,No,Yes,32,Yes,No,DSL,Yes,No internet service,Yes,No,Yes,Yes,Two year,No,Electronic check,21.74,708.7,3,Low,No
+1762-TELCO,Female,0,Yes,No,15,No,No phone service,DSL,No,Yes,No internet service,No internet service,No,Yes,Month-to-month,Yes,Electronic check,65.36,1010.78,3,High,Yes
+1763-TELCO,Male,0,No,No,12,Yes,No,No,No,Yes,No,No internet service,Yes,No,Two year,No,Credit card (automatic),58.32,695.04,5,Medium,No
+1764-TELCO,Female,0,Yes,Yes,57,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),32.01,1826.48,2,High,Yes
+1765-TELCO,Female,0,Yes,No,8,Yes,No phone service,Fiber optic,Yes,No,No internet service,Yes,No,No internet service,Two year,No,Electronic check,87.35,729.84,0,Medium,Yes
+1766-TELCO,Female,0,No,No,72,Yes,No phone service,Fiber optic,No,No internet service,No,No,No internet service,No internet service,One year,No,Credit card (automatic),118.04,8491.65,2,Low,No
+1767-TELCO,Male,0,Yes,Yes,27,Yes,Yes,DSL,No,No,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,58.01,1586.43,1,Low,No
+1768-TELCO,Male,0,Yes,No,62,Yes,No phone service,Fiber optic,No,No,No,No internet service,No internet service,No,One year,Yes,Mailed check,81.02,5016.7,0,High,No
+1769-TELCO,Female,0,No,No,12,Yes,Yes,Fiber optic,Yes,No,No,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),115.03,1372.13,2,High,Yes
+1770-TELCO,Female,0,No,Yes,65,No,No,Fiber optic,No,No internet service,No,No,Yes,No internet service,Month-to-month,Yes,Electronic check,101.82,6644.32,2,Medium,Yes
+1771-TELCO,Female,1,No,Yes,42,Yes,No phone service,Fiber optic,No,Yes,No,No internet service,No,No,Two year,No,Credit card (automatic),64.84,2690.76,2,Medium,No
+1772-TELCO,Female,0,No,No,62,Yes,No phone service,DSL,Yes,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),92.37,5710.8,3,Medium,Yes
+1773-TELCO,Male,0,No,No,11,Yes,No phone service,DSL,No internet service,No internet service,No internet service,No internet service,No,No,Month-to-month,No,Electronic check,31.13,314.85,0,High,Yes
+1774-TELCO,Male,0,Yes,No,43,Yes,No,No,No,No,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),69.72,2983.87,3,High,Yes
+1775-TELCO,Female,0,No,No,17,Yes,Yes,Fiber optic,No internet service,No,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),46.3,760.14,0,High,Yes
+1776-TELCO,Female,0,Yes,Yes,32,Yes,No,Fiber optic,No,No,No internet service,No internet service,Yes,Yes,Two year,No,Mailed check,34.45,1110.34,1,High,No
+1777-TELCO,Male,1,Yes,Yes,40,Yes,No,DSL,Yes,Yes,No,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),61.09,2473.42,3,High,Yes
+1778-TELCO,Male,0,Yes,No,23,Yes,No phone service,DSL,No internet service,Yes,Yes,No,No internet service,No,Two year,No,Credit card (automatic),31.42,751.32,0,Low,No
+1779-TELCO,Female,0,No,Yes,56,Yes,Yes,Fiber optic,No internet service,Yes,Yes,No,No internet service,Yes,Two year,Yes,Electronic check,88.5,4942.45,1,High,No
+1780-TELCO,Female,0,No,Yes,6,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No,No,No internet service,Month-to-month,No,Mailed check,64.1,433.48,0,Medium,Yes
+1781-TELCO,Female,0,Yes,No,50,Yes,No phone service,Fiber optic,No internet service,No,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),71.63,3590.89,0,High,Yes
+1782-TELCO,Male,0,No,No,37,No,No,DSL,No,No internet service,Yes,No internet service,No,No internet service,Two year,Yes,Credit card (automatic),32.96,1209.46,1,Medium,No
+1783-TELCO,Male,0,No,No,64,No,No,Fiber optic,No,Yes,No,No internet service,No internet service,No,Month-to-month,No,Mailed check,32.3,2100.75,3,Low,Yes
+1784-TELCO,Male,0,No,No,54,No,No phone service,DSL,No internet service,No,No internet service,Yes,Yes,Yes,Month-to-month,No,Electronic check,76.88,4174.51,1,Medium,No
+1785-TELCO,Female,0,No,Yes,72,Yes,No phone service,DSL,No,Yes,No,No internet service,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),117.24,8466.21,1,Medium,Yes
+1786-TELCO,Female,0,Yes,No,49,Yes,Yes,Fiber optic,No internet service,No,Yes,No,No internet service,Yes,One year,Yes,Credit card (automatic),27.92,1337.69,4,Low,No
+1787-TELCO,Male,0,Yes,Yes,11,Yes,No,DSL,No internet service,No,Yes,Yes,No,Yes,One year,Yes,Electronic check,46.97,513.5,2,Medium,No
+1788-TELCO,Male,0,No,No,49,No,No phone service,DSL,Yes,No internet service,No internet service,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),105.63,5212.05,1,Medium,Yes
+1789-TELCO,Female,0,Yes,No,21,Yes,No phone service,Fiber optic,No internet service,No internet service,No,Yes,No,No internet service,Month-to-month,No,Credit card (automatic),25.51,536.11,1,Medium,Yes
+1790-TELCO,Male,0,No,No,66,Yes,Yes,Fiber optic,No,Yes,No internet service,Yes,No internet service,Yes,Two year,No,Credit card (automatic),106.28,7032.83,0,Medium,No
+1791-TELCO,Male,0,No,No,63,Yes,Yes,No,No internet service,No internet service,Yes,No internet service,No internet service,No,One year,Yes,Electronic check,70.94,4478.01,3,Low,No
+1792-TELCO,Female,0,Yes,No,28,Yes,No phone service,Fiber optic,Yes,No internet service,No,No,Yes,No,One year,Yes,Mailed check,59.28,1694.08,1,High,No
+1793-TELCO,Male,0,Yes,Yes,17,Yes,Yes,DSL,No,No internet service,No internet service,No internet service,Yes,No,One year,No,Credit card (automatic),49.37,817.75,4,High,No
+1794-TELCO,Female,0,Yes,No,6,Yes,No phone service,DSL,Yes,No,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,48.11,296.21,2,Low,Yes
+1795-TELCO,Female,0,No,No,19,Yes,No,No,Yes,No internet service,No internet service,No,Yes,No internet service,One year,No,Mailed check,48.98,892.94,2,High,No
+1796-TELCO,Female,0,Yes,Yes,56,Yes,Yes,Fiber optic,No internet service,Yes,Yes,No internet service,No,No,Month-to-month,Yes,Bank transfer (automatic),107.17,6020.54,3,Medium,Yes
+1797-TELCO,Female,0,No,No,28,Yes,No,Fiber optic,Yes,No,No internet service,No internet service,No,No internet service,Month-to-month,No,Bank transfer (automatic),90.99,2570.92,1,Low,Yes
+1798-TELCO,Female,0,Yes,No,66,Yes,No,DSL,Yes,No,No,No internet service,No internet service,No internet service,One year,Yes,Mailed check,85.56,5601.24,3,Medium,No
+1799-TELCO,Female,0,Yes,Yes,38,Yes,No,Fiber optic,No,No internet service,No internet service,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),98.52,3761.34,0,Medium,Yes
+1800-TELCO,Female,0,No,No,37,Yes,No phone service,DSL,Yes,No,Yes,Yes,No internet service,No,Two year,Yes,Bank transfer (automatic),44.09,1622.8,6,Medium,No
+1801-TELCO,Male,1,No,No,68,Yes,No,Fiber optic,No internet service,Yes,No internet service,Yes,No,No,Month-to-month,Yes,Mailed check,80.36,5426.89,3,High,Yes
+1802-TELCO,Female,0,No,No,49,Yes,No,No,No internet service,Yes,Yes,No internet service,No internet service,No internet service,Two year,No,Electronic check,64.49,3152.0,0,Medium,No
+1803-TELCO,Female,0,No,No,43,No,No,No,No internet service,No,Yes,No,No,No,Two year,Yes,Bank transfer (automatic),96.89,4135.69,1,Low,No
+1804-TELCO,Male,0,No,No,36,Yes,No phone service,Fiber optic,Yes,No internet service,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),49.33,1767.44,1,High,Yes
+1805-TELCO,Male,1,No,No,58,No,No,Fiber optic,No,No internet service,No,No,Yes,No,One year,Yes,Electronic check,82.89,4796.05,1,Low,No
+1806-TELCO,Male,0,No,No,13,No,No,No,No internet service,No,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,106.91,1413.67,2,Medium,Yes
+1807-TELCO,Female,0,No,Yes,52,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No internet service,Two year,No,Electronic check,58.67,3078.26,0,Low,No
+1808-TELCO,Male,0,Yes,No,58,Yes,No phone service,DSL,No internet service,No,Yes,No internet service,Yes,No internet service,Month-to-month,No,Mailed check,24.95,1457.8,1,Medium,No
+1809-TELCO,Female,0,No,No,32,Yes,No,Fiber optic,No internet service,No internet service,No,No,Yes,Yes,One year,Yes,Electronic check,70.11,2195.79,2,Medium,No
+1810-TELCO,Female,0,No,Yes,60,Yes,Yes,DSL,No,No internet service,No,Yes,Yes,No,Month-to-month,No,Mailed check,53.02,3224.3,1,Low,No
+1811-TELCO,Female,1,Yes,No,58,Yes,No phone service,Fiber optic,No internet service,No,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),85.81,4995.6,5,Medium,Yes
+1812-TELCO,Female,0,No,No,56,Yes,No phone service,Fiber optic,No,Yes,Yes,Yes,No internet service,No internet service,Month-to-month,No,Credit card (automatic),113.83,6327.9,4,Low,Yes
+1813-TELCO,Male,0,Yes,Yes,28,Yes,No phone service,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,67.05,1909.28,2,Medium,Yes
+1814-TELCO,Male,0,Yes,No,1,Yes,No phone service,Fiber optic,No internet service,Yes,No internet service,No,No internet service,No,One year,Yes,Electronic check,65.1,35.13,1,Medium,Yes
+1815-TELCO,Female,0,No,No,42,Yes,No phone service,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic),84.04,3537.6,3,Low,No
+1816-TELCO,Female,0,Yes,No,48,Yes,No phone service,Fiber optic,Yes,No,Yes,No internet service,No internet service,No internet service,One year,Yes,Mailed check,28.65,1371.86,2,High,No
+1817-TELCO,Female,0,No,Yes,40,Yes,No,No,Yes,No,No,Yes,No,No internet service,Month-to-month,Yes,Mailed check,43.73,1741.18,2,Low,No
+1818-TELCO,Male,0,Yes,Yes,63,Yes,No,Fiber optic,No internet service,Yes,No internet service,No,No internet service,Yes,Month-to-month,Yes,Electronic check,110.61,7007.4,2,Low,Yes
+1819-TELCO,Female,0,Yes,No,72,Yes,No,DSL,No,Yes,No,Yes,No internet service,No internet service,Month-to-month,No,Electronic check,85.58,6155.5,6,Medium,Yes
+1820-TELCO,Female,0,Yes,No,4,Yes,No,No,No internet service,Yes,No internet service,No,No internet service,Yes,Two year,Yes,Electronic check,19.6,35.93,1,Medium,No
+1821-TELCO,Male,0,No,Yes,38,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Two year,No,Credit card (automatic),38.81,1519.44,0,Medium,No
+1822-TELCO,Male,1,No,No,27,Yes,No,DSL,No,No internet service,No internet service,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),86.88,2387.81,0,Low,Yes
+1823-TELCO,Female,0,Yes,Yes,9,Yes,No phone service,DSL,Yes,No,No internet service,Yes,No internet service,No,Month-to-month,No,Electronic check,95.07,874.07,0,High,Yes
+1824-TELCO,Male,1,Yes,No,16,Yes,No,Fiber optic,No,Yes,No internet service,Yes,No internet service,No,Month-to-month,No,Mailed check,102.66,1639.35,2,Medium,Yes
+1825-TELCO,Male,0,No,No,56,Yes,No,No,No internet service,No,No internet service,Yes,No,No,One year,No,Bank transfer (automatic),47.61,2625.45,4,Low,No
+1826-TELCO,Female,0,No,No,31,Yes,No phone service,No,No,Yes,No internet service,No internet service,Yes,Yes,One year,No,Mailed check,111.82,3495.49,1,Medium,No
+1827-TELCO,Male,0,Yes,Yes,14,Yes,No,No,No internet service,No,No,No internet service,No internet service,No,One year,No,Bank transfer (automatic),73.82,991.03,0,High,No
+1828-TELCO,Female,0,Yes,No,25,Yes,No,Fiber optic,Yes,No,No internet service,No,No,Yes,Month-to-month,Yes,Credit card (automatic),88.25,2163.11,2,Medium,Yes
+1829-TELCO,Male,0,No,Yes,34,Yes,No,Fiber optic,No,Yes,No internet service,No,Yes,No,One year,No,Bank transfer (automatic),78.22,2663.22,0,Low,No
+1830-TELCO,Female,0,No,No,67,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check,30.59,2015.54,0,Medium,No
+1831-TELCO,Female,0,No,No,24,Yes,No,DSL,No,No,No internet service,No internet service,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),115.04,2711.73,2,Low,Yes
+1832-TELCO,Female,0,No,Yes,26,No,No phone service,Fiber optic,No internet service,No,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),30.6,787.91,0,Medium,Yes
+1833-TELCO,Male,1,No,Yes,20,Yes,No phone service,Fiber optic,No,No,No,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,43.87,841.12,1,High,Yes
+1834-TELCO,Female,1,Yes,No,64,Yes,No,Fiber optic,No,No internet service,No,No,No internet service,Yes,Month-to-month,Yes,Electronic check,100.02,6367.33,1,Medium,Yes
+1835-TELCO,Male,0,No,No,10,Yes,No,Fiber optic,No internet service,Yes,No internet service,No internet service,No,Yes,Two year,Yes,Bank transfer (automatic),80.42,761.89,3,Medium,Yes
+1836-TELCO,Female,0,Yes,No,67,Yes,No,DSL,No internet service,No internet service,No,No,No,No,Month-to-month,Yes,Mailed check,102.48,6836.67,1,High,Yes
+1837-TELCO,Female,0,No,Yes,24,Yes,No phone service,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,Yes,Two year,No,Bank transfer (automatic),70.08,1703.47,2,Medium,No
+1838-TELCO,Male,0,Yes,No,5,Yes,No phone service,DSL,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),56.14,311.59,3,Medium,No
+1839-TELCO,Female,0,No,No,67,Yes,Yes,Fiber optic,Yes,Yes,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Mailed check,110.9,7425.55,1,Medium,Yes
+1840-TELCO,Female,0,No,No,58,Yes,Yes,Fiber optic,No,No internet service,No internet service,Yes,Yes,No,One year,Yes,Electronic check,21.89,1270.28,2,Medium,No
+1841-TELCO,Male,0,Yes,No,27,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No internet service,Month-to-month,No,Electronic check,104.29,2769.1,2,Medium,Yes
+1842-TELCO,Female,1,Yes,No,15,Yes,No phone service,No,Yes,No,Yes,Yes,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),41.45,578.68,0,Medium,No
+1843-TELCO,Female,0,No,No,35,Yes,Yes,DSL,No internet service,No,Yes,Yes,No,No internet service,Month-to-month,No,Credit card (automatic),103.55,3600.01,4,High,Yes
+1844-TELCO,Female,0,No,No,53,Yes,No,Fiber optic,No,No internet service,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),32.24,1713.11,3,High,Yes
+1845-TELCO,Female,0,No,No,44,Yes,No,DSL,Yes,No internet service,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),76.56,3392.6,3,Medium,Yes
+1846-TELCO,Male,0,No,No,26,Yes,No phone service,Fiber optic,No internet service,Yes,No,No,No,No internet service,Month-to-month,No,Mailed check,107.5,2805.5,2,Medium,Yes
+1847-TELCO,Male,0,No,Yes,47,Yes,Yes,No,No internet service,Yes,No internet service,Yes,Yes,No,Month-to-month,Yes,Mailed check,65.84,3083.69,3,Medium,Yes
+1848-TELCO,Female,1,Yes,No,34,Yes,No,Fiber optic,No,No internet service,Yes,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),93.28,3133.35,1,Low,Yes
+1849-TELCO,Male,0,Yes,No,50,Yes,No phone service,No,No internet service,No internet service,Yes,No internet service,No internet service,No,Two year,Yes,Mailed check,99.12,4984.08,1,Medium,No
+1850-TELCO,Female,1,No,No,12,Yes,Yes,DSL,No internet service,No,No,No internet service,Yes,No,Month-to-month,Yes,Mailed check,92.27,1093.62,1,High,Yes
+1851-TELCO,Male,0,Yes,Yes,4,Yes,No,No,Yes,No,Yes,Yes,Yes,No internet service,One year,No,Mailed check,111.25,468.61,3,Medium,Yes
+1852-TELCO,Female,0,Yes,Yes,48,Yes,Yes,DSL,Yes,Yes,No internet service,No internet service,Yes,No,Month-to-month,Yes,Bank transfer (automatic),63.16,3032.98,2,High,No
+1853-TELCO,Female,0,Yes,No,55,Yes,No phone service,No,No internet service,No,No internet service,No,Yes,Yes,One year,No,Electronic check,35.65,1984.62,2,Low,No
+1854-TELCO,Female,0,No,Yes,1,Yes,Yes,DSL,Yes,Yes,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),23.06,63.79,4,Medium,Yes
+1855-TELCO,Female,1,Yes,No,66,Yes,No phone service,DSL,No internet service,Yes,No internet service,No internet service,No,No,Two year,Yes,Electronic check,43.02,2881.42,3,Medium,No
+1856-TELCO,Female,1,No,Yes,30,Yes,Yes,Fiber optic,No,Yes,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Mailed check,32.64,982.71,1,Medium,Yes
+1857-TELCO,Female,0,Yes,Yes,3,Yes,No,No,Yes,No,No,No internet service,Yes,No,Two year,No,Bank transfer (automatic),74.32,224.11,1,High,No
+1858-TELCO,Male,0,No,Yes,21,Yes,No phone service,DSL,No internet service,No internet service,No internet service,No,No,No internet service,Month-to-month,No,Credit card (automatic),36.84,750.21,2,High,No
+1859-TELCO,Female,0,Yes,Yes,49,Yes,No phone service,Fiber optic,No internet service,No internet service,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,22.16,1129.42,1,Low,Yes
+1860-TELCO,Male,1,No,No,62,Yes,No phone service,No,Yes,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),21.87,1351.73,1,Low,No
+1861-TELCO,Female,0,No,Yes,38,No,Yes,Fiber optic,Yes,No internet service,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),101.82,3831.92,1,Low,Yes
+1862-TELCO,Male,0,Yes,No,15,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No internet service,Month-to-month,No,Electronic check,77.69,1158.62,0,Medium,No
+1863-TELCO,Male,0,No,No,52,Yes,No,Fiber optic,No internet service,No internet service,No,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,54.24,2783.19,1,Medium,Yes
+1864-TELCO,Male,0,No,No,46,Yes,No phone service,Fiber optic,No,No,Yes,Yes,No internet service,Yes,One year,Yes,Credit card (automatic),108.12,4973.77,2,Medium,No
+1865-TELCO,Female,0,No,No,25,Yes,No phone service,No,No,No internet service,No,Yes,Yes,No internet service,Two year,No,Electronic check,25.3,638.63,2,Medium,No
+1866-TELCO,Female,0,No,No,21,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),116.77,2435.95,2,Medium,Yes
+1867-TELCO,Male,1,No,No,5,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No internet service,Two year,Yes,Credit card (automatic),80.19,358.12,1,High,Yes
+1868-TELCO,Female,0,No,Yes,70,Yes,No,No,No,No,No,No internet service,No,No internet service,Month-to-month,No,Mailed check,36.69,2612.65,4,Medium,Yes
+1869-TELCO,Male,0,No,No,47,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),86.5,4092.84,2,Medium,Yes
+1870-TELCO,Female,1,No,No,68,Yes,Yes,DSL,Yes,No,Yes,No internet service,No,No internet service,Two year,Yes,Credit card (automatic),94.97,6491.85,1,Low,No
+1871-TELCO,Male,0,Yes,No,18,Yes,No phone service,DSL,No,Yes,No,No,Yes,No internet service,Two year,Yes,Credit card (automatic),61.4,1091.89,0,Medium,No
+1872-TELCO,Male,1,Yes,No,21,Yes,No,Fiber optic,No,No internet service,No internet service,No internet service,Yes,Yes,One year,Yes,Mailed check,104.84,2227.72,1,Medium,No
+1873-TELCO,Female,0,No,No,23,Yes,Yes,DSL,No internet service,No internet service,No internet service,Yes,No,No,Month-to-month,No,Credit card (automatic),33.4,766.74,0,Medium,No
+1874-TELCO,Male,0,No,No,64,Yes,Yes,No,No,No,Yes,Yes,No internet service,Yes,Month-to-month,No,Mailed check,46.27,2931.39,1,High,No
+1875-TELCO,Female,1,Yes,No,67,Yes,No phone service,Fiber optic,No internet service,No internet service,No internet service,Yes,No internet service,No internet service,Month-to-month,No,Mailed check,27.65,1814.99,1,High,Yes
+1876-TELCO,Male,0,Yes,No,40,Yes,Yes,DSL,No,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Mailed check,39.44,1562.11,3,High,Yes
+1877-TELCO,Male,0,Yes,Yes,10,Yes,Yes,Fiber optic,No,No,No internet service,No,No,No,Month-to-month,Yes,Mailed check,42.24,386.16,2,Medium,Yes
+1878-TELCO,Female,0,No,No,52,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),110.47,5794.27,2,Medium,No
+1879-TELCO,Female,0,Yes,Yes,72,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),26.1,1834.12,0,Medium,No
+1880-TELCO,Female,0,No,No,61,Yes,Yes,No,No internet service,Yes,No internet service,Yes,No internet service,No,Month-to-month,No,Bank transfer (automatic),61.21,3727.92,1,Low,No
+1881-TELCO,Male,0,No,No,64,Yes,No,Fiber optic,No internet service,Yes,Yes,No internet service,Yes,No,Month-to-month,No,Electronic check,71.76,4587.85,2,Medium,Yes
+1882-TELCO,Female,1,Yes,Yes,5,Yes,No phone service,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Mailed check,108.57,522.91,1,Low,Yes
+1883-TELCO,Male,0,No,Yes,53,Yes,No phone service,Fiber optic,No,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,No,Credit card (automatic),118.52,6288.7,1,Medium,Yes
+1884-TELCO,Male,0,No,Yes,55,Yes,No,Fiber optic,No internet service,No internet service,Yes,No,No internet service,Yes,One year,No,Credit card (automatic),93.97,5133.35,1,Medium,No
+1885-TELCO,Female,0,No,No,37,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,115.81,4313.36,1,High,Yes
+1886-TELCO,Female,0,No,No,56,Yes,No phone service,DSL,Yes,Yes,No internet service,No internet service,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),97.35,5434.84,1,Medium,Yes
+1887-TELCO,Male,0,Yes,No,59,Yes,No phone service,Fiber optic,Yes,No,Yes,No,No internet service,No,Two year,Yes,Credit card (automatic),115.05,6797.08,1,High,No
+1888-TELCO,Male,1,Yes,No,69,Yes,No phone service,DSL,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,89.33,6185.33,0,Low,Yes
+1889-TELCO,Female,0,No,No,59,Yes,No phone service,DSL,No internet service,No internet service,Yes,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),26.27,1588.83,3,Low,Yes
+1890-TELCO,Female,0,No,No,2,No,No phone service,Fiber optic,Yes,Yes,No,No,No internet service,No,Month-to-month,Yes,Credit card (automatic),58.64,150.86,2,Medium,Yes
+1891-TELCO,Female,0,Yes,No,65,Yes,No,DSL,Yes,No internet service,No internet service,Yes,No,No,Two year,Yes,Mailed check,83.23,5420.78,2,Medium,No
+1892-TELCO,Female,0,No,No,60,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Electronic check,53.5,3198.84,3,Low,No
+1893-TELCO,Female,0,Yes,No,51,No,No phone service,Fiber optic,No internet service,No,No internet service,No,No internet service,No,Month-to-month,Yes,Credit card (automatic),45.73,2332.55,1,Low,Yes
+1894-TELCO,Male,0,No,Yes,30,Yes,No phone service,No,No internet service,No internet service,Yes,Yes,Yes,No internet service,Month-to-month,No,Electronic check,76.28,2315.27,1,Medium,No
+1895-TELCO,Male,0,No,No,11,No,Yes,Fiber optic,Yes,Yes,No,No,No,No internet service,One year,No,Electronic check,112.07,1270.52,3,Medium,Yes
+1896-TELCO,Male,0,Yes,No,39,No,Yes,DSL,Yes,No internet service,Yes,No internet service,Yes,No,Month-to-month,No,Electronic check,21.77,809.41,1,Medium,No
+1897-TELCO,Male,0,Yes,Yes,72,Yes,Yes,Fiber optic,No internet service,No,No internet service,No internet service,No,Yes,One year,Yes,Mailed check,95.56,6868.81,5,Medium,Yes
+1898-TELCO,Female,0,Yes,No,63,Yes,Yes,No,No,Yes,No internet service,No,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),90.88,5753.05,0,Low,Yes
+1899-TELCO,Female,0,Yes,Yes,64,Yes,Yes,No,Yes,No internet service,No internet service,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),115.13,7361.49,1,High,Yes
+1900-TELCO,Female,0,No,Yes,61,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,Yes,One year,Yes,Credit card (automatic),111.79,6802.41,1,Medium,No
+1901-TELCO,Male,0,Yes,No,54,Yes,No,DSL,No internet service,Yes,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,94.85,5113.03,2,Medium,Yes
+1902-TELCO,Male,0,No,Yes,58,Yes,Yes,No,No,No,No,No,No internet service,No internet service,Two year,No,Bank transfer (automatic),70.55,4102.18,2,High,No
+1903-TELCO,Female,0,Yes,No,56,Yes,Yes,DSL,No,Yes,No internet service,No,No,No internet service,Month-to-month,No,Credit card (automatic),38.78,2221.66,1,High,No
+1904-TELCO,Female,0,Yes,No,34,Yes,No,Fiber optic,Yes,No internet service,Yes,No internet service,No,Yes,Month-to-month,No,Credit card (automatic),73.05,2483.0,1,Medium,Yes
+1905-TELCO,Male,0,No,Yes,31,No,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check,95.17,2921.12,3,Medium,Yes
+1906-TELCO,Male,1,Yes,No,52,Yes,No phone service,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,108.26,5595.8,1,Medium,Yes
+1907-TELCO,Female,0,Yes,Yes,1,Yes,No phone service,DSL,No internet service,No internet service,No internet service,No,No,No,One year,No,Bank transfer (automatic),97.62,51.85,5,Medium,Yes
+1908-TELCO,Female,0,Yes,No,55,Yes,Yes,DSL,Yes,No,Yes,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,37.87,2088.73,1,Medium,No
+1909-TELCO,Male,1,Yes,No,22,Yes,No,Fiber optic,No internet service,No,No,Yes,No internet service,Yes,One year,Yes,Mailed check,78.52,1731.9,3,Medium,No
+1910-TELCO,Female,0,No,Yes,40,Yes,No phone service,No,Yes,No internet service,No,Yes,Yes,No internet service,One year,Yes,Bank transfer (automatic),51.63,2035.72,3,High,No
+1911-TELCO,Female,0,No,Yes,1,Yes,No,DSL,No,No internet service,No,No internet service,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),19.18,38.71,1,Low,Yes
+1912-TELCO,Female,0,Yes,No,65,No,No phone service,No,No,No,Yes,Yes,No,No internet service,Two year,Yes,Mailed check,38.37,2518.16,1,High,No
+1913-TELCO,Male,0,Yes,No,63,Yes,Yes,DSL,No internet service,Yes,No,No,No,Yes,One year,No,Credit card (automatic),29.63,1842.6,1,High,No
+1914-TELCO,Male,0,Yes,Yes,54,Yes,No,Fiber optic,No,No internet service,Yes,No internet service,Yes,No,Month-to-month,No,Mailed check,102.94,5543.17,1,Medium,Yes
+1915-TELCO,Male,1,No,No,42,Yes,No,DSL,No internet service,Yes,No internet service,Yes,No,Yes,One year,Yes,Bank transfer (automatic),44.23,1906.71,2,Medium,No
+1916-TELCO,Male,0,No,No,21,No,No,No,No internet service,No internet service,No internet service,Yes,Yes,No internet service,One year,Yes,Mailed check,46.86,971.49,3,Medium,No
+1917-TELCO,Male,0,No,No,22,Yes,No phone service,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),114.72,2549.92,2,High,Yes
+1918-TELCO,Male,0,No,No,38,Yes,No phone service,Fiber optic,No internet service,Yes,No,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),56.35,2136.57,0,Low,Yes
+1919-TELCO,Male,1,Yes,No,8,Yes,No phone service,No,No,Yes,Yes,No,Yes,No internet service,Month-to-month,Yes,Mailed check,19.21,183.01,0,Medium,Yes
+1920-TELCO,Female,0,Yes,No,62,Yes,Yes,Fiber optic,Yes,No internet service,Yes,Yes,No,No internet service,Month-to-month,Yes,Credit card (automatic),46.78,2927.26,0,Medium,Yes
+1921-TELCO,Female,0,Yes,No,47,Yes,No phone service,No,Yes,Yes,Yes,No,No internet service,Yes,One year,Yes,Mailed check,30.24,1438.06,4,High,No
+1922-TELCO,Female,0,No,No,17,Yes,Yes,Fiber optic,No,No internet service,No internet service,No,No internet service,Yes,Month-to-month,No,Mailed check,28.58,521.34,0,High,Yes
+1923-TELCO,Female,0,Yes,Yes,17,Yes,No,No,No,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),26.04,486.6,0,Medium,No
+1924-TELCO,Female,1,No,No,13,Yes,No,Fiber optic,No,Yes,No internet service,No internet service,No,Yes,Month-to-month,Yes,Electronic check,77.87,1020.31,1,Low,Yes
+1925-TELCO,Female,1,No,No,17,Yes,Yes,DSL,No,No internet service,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),37.28,607.51,3,Medium,Yes
+1926-TELCO,Female,0,Yes,No,38,Yes,No phone service,Fiber optic,Yes,Yes,No internet service,Yes,Yes,Yes,One year,Yes,Mailed check,54.55,2062.76,2,Low,No
+1927-TELCO,Male,1,Yes,No,45,Yes,Yes,DSL,No internet service,No internet service,Yes,No internet service,No internet service,No,Month-to-month,Yes,Electronic check,104.88,4745.43,1,High,Yes
+1928-TELCO,Male,0,Yes,No,6,Yes,No,Fiber optic,No internet service,No internet service,Yes,Yes,Yes,No internet service,Month-to-month,No,Electronic check,60.9,380.49,0,Medium,Yes
+1929-TELCO,Female,1,No,No,35,Yes,No,Fiber optic,Yes,No internet service,No,No,Yes,No,Month-to-month,No,Credit card (automatic),110.28,3827.58,1,High,Yes
+1930-TELCO,Female,0,No,No,14,Yes,Yes,Fiber optic,No internet service,No,No,Yes,Yes,No internet service,Month-to-month,Yes,Mailed check,68.29,911.18,2,Medium,Yes
+1931-TELCO,Male,0,Yes,No,72,Yes,No phone service,DSL,Yes,Yes,Yes,No internet service,Yes,No,Month-to-month,No,Bank transfer (automatic),58.33,4218.06,1,Medium,No
+1932-TELCO,Female,0,Yes,Yes,61,Yes,No phone service,DSL,No internet service,No,Yes,No internet service,No internet service,No internet service,Two year,No,Electronic check,93.66,5688.37,1,Low,No
+1933-TELCO,Female,0,No,No,15,Yes,Yes,Fiber optic,No,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,No,Electronic check,25.6,383.97,2,Medium,Yes
+1934-TELCO,Male,0,Yes,No,54,Yes,Yes,No,No,No internet service,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),27.24,1495.63,1,Low,No
+1935-TELCO,Female,0,No,Yes,27,Yes,No phone service,Fiber optic,No,No,No,Yes,No,No,One year,Yes,Bank transfer (automatic),83.77,2268.06,1,Medium,No
+1936-TELCO,Male,0,No,No,13,Yes,No,Fiber optic,Yes,No,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,67.19,831.8,0,Low,Yes
+1937-TELCO,Female,0,Yes,No,31,No,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),97.69,2996.95,2,Medium,Yes
+1938-TELCO,Male,0,Yes,No,35,Yes,No phone service,Fiber optic,No internet service,No internet service,No,Yes,No,No,Two year,No,Credit card (automatic),110.34,3833.83,0,Medium,No
+1939-TELCO,Male,0,Yes,Yes,60,Yes,No phone service,DSL,No internet service,No,Yes,No,No,No internet service,Two year,No,Electronic check,57.28,3412.59,3,Medium,No
+1940-TELCO,Male,1,Yes,Yes,6,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,No,Credit card (automatic),78.19,475.68,1,Low,Yes
+1941-TELCO,Female,0,No,No,69,No,No,DSL,Yes,No internet service,No internet service,Yes,No internet service,No,Month-to-month,Yes,Mailed check,68.57,4731.73,1,Medium,No
+1942-TELCO,Male,0,No,Yes,58,Yes,No,No,No internet service,Yes,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic),116.9,6750.52,2,Medium,Yes
+1943-TELCO,Female,0,No,No,49,Yes,No,DSL,No,Yes,Yes,No internet service,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),101.77,4943.49,0,Medium,Yes
+1944-TELCO,Female,1,Yes,No,23,Yes,No,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,Yes,One year,No,Electronic check,109.88,2494.38,3,Low,Yes
+1945-TELCO,Female,0,No,Yes,34,Yes,Yes,DSL,No,No,No internet service,No,No,No,Two year,Yes,Credit card (automatic),43.81,1537.98,2,High,No
+1946-TELCO,Female,0,Yes,No,26,Yes,No phone service,DSL,Yes,No internet service,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),95.89,2489.99,4,High,Yes
+1947-TELCO,Male,0,Yes,No,47,Yes,Yes,Fiber optic,No,No,No internet service,No internet service,No,No,One year,No,Bank transfer (automatic),44.93,2148.44,1,Low,No
+1948-TELCO,Male,1,Yes,No,5,Yes,Yes,DSL,No,No,No,Yes,No,Yes,One year,Yes,Credit card (automatic),39.23,231.03,1,Medium,No
+1949-TELCO,Female,0,Yes,No,20,Yes,Yes,DSL,No,Yes,No,No internet service,No internet service,No,Month-to-month,Yes,Electronic check,113.15,2264.15,2,Medium,Yes
+1950-TELCO,Female,0,Yes,No,6,Yes,Yes,Fiber optic,Yes,No internet service,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),20.19,141.81,2,Medium,Yes
+1951-TELCO,Male,0,Yes,No,70,Yes,Yes,DSL,Yes,No internet service,Yes,Yes,No internet service,Yes,One year,Yes,Mailed check,115.27,8038.18,1,Low,No
+1952-TELCO,Female,1,No,No,59,Yes,No,DSL,Yes,Yes,No internet service,No internet service,No,Yes,Two year,No,Credit card (automatic),33.25,1980.59,2,Low,No
+1953-TELCO,Male,0,Yes,No,64,Yes,No,No,Yes,No internet service,No internet service,Yes,Yes,No internet service,One year,Yes,Credit card (automatic),100.6,6415.64,1,Low,No
+1954-TELCO,Female,0,No,No,18,Yes,No phone service,Fiber optic,No internet service,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,45.98,860.85,1,Medium,Yes
+1955-TELCO,Female,1,No,No,4,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),53.5,172.37,1,High,Yes
+1956-TELCO,Male,0,Yes,No,17,Yes,No phone service,No,No,No,Yes,Yes,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),40.03,707.82,4,Medium,Yes
+1957-TELCO,Female,0,Yes,No,14,No,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,77.09,1039.25,3,High,No
+1958-TELCO,Male,0,Yes,Yes,13,Yes,No,DSL,No internet service,No,No,Yes,No,No,One year,Yes,Bank transfer (automatic),53.23,730.11,2,Low,No
+1959-TELCO,Female,0,No,No,7,Yes,No,Fiber optic,No internet service,No,Yes,No,No,No internet service,Month-to-month,Yes,Electronic check,84.32,570.66,4,Low,Yes
+1960-TELCO,Female,0,Yes,Yes,44,No,Yes,No,No internet service,Yes,Yes,No internet service,No,Yes,Two year,Yes,Mailed check,19.82,887.52,2,Medium,No
+1961-TELCO,Female,0,No,No,15,Yes,Yes,Fiber optic,No,No,Yes,Yes,No internet service,Yes,One year,No,Mailed check,24.72,369.55,3,Medium,No
+1962-TELCO,Male,0,Yes,No,19,Yes,No,Fiber optic,Yes,No internet service,No internet service,Yes,Yes,Yes,One year,Yes,Mailed check,28.27,523.76,3,Medium,No
+1963-TELCO,Female,0,Yes,No,63,Yes,No phone service,DSL,Yes,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),60.36,3817.22,3,Medium,No
+1964-TELCO,Female,1,No,No,35,Yes,No phone service,No,Yes,Yes,No internet service,Yes,No,No internet service,Month-to-month,No,Mailed check,100.14,3549.65,4,Low,Yes
+1965-TELCO,Female,0,No,No,35,Yes,No,Fiber optic,No,No internet service,No internet service,Yes,Yes,No internet service,Two year,Yes,Electronic check,107.51,3716.98,1,Medium,No
+1966-TELCO,Female,1,Yes,No,19,Yes,No phone service,No,No,No internet service,No,Yes,No internet service,No internet service,Month-to-month,Yes,Mailed check,42.85,856.04,3,Medium,Yes
+1967-TELCO,Male,0,No,No,20,Yes,No,DSL,No internet service,No,No internet service,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,75.97,1530.31,1,Medium,No
+1968-TELCO,Male,1,No,No,35,Yes,No phone service,DSL,No internet service,No internet service,Yes,No internet service,Yes,No internet service,Two year,Yes,Bank transfer (automatic),95.47,3372.18,4,High,No
+1969-TELCO,Female,0,No,No,32,Yes,No,DSL,Yes,Yes,Yes,No,No internet service,Yes,Two year,No,Credit card (automatic),47.28,1501.35,0,Low,No
+1970-TELCO,Male,0,No,No,48,Yes,No phone service,Fiber optic,No,No internet service,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),59.36,2846.46,4,High,Yes
+1971-TELCO,Female,0,No,Yes,44,Yes,Yes,DSL,No,No,Yes,No,No,No internet service,One year,Yes,Bank transfer (automatic),70.91,3156.93,4,Medium,No
+1972-TELCO,Female,1,Yes,No,24,Yes,No,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Mailed check,31.8,754.68,2,High,No
+1973-TELCO,Female,0,Yes,No,61,Yes,No,No,Yes,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,20.86,1275.93,0,Low,No
+1974-TELCO,Male,0,No,No,17,Yes,No phone service,DSL,No internet service,Yes,No internet service,No,No,No internet service,Month-to-month,Yes,Mailed check,33.61,523.39,0,Medium,No
+1975-TELCO,Male,0,Yes,Yes,71,Yes,No,No,No internet service,Yes,Yes,No internet service,No,No,Two year,No,Bank transfer (automatic),81.25,5734.61,2,Medium,No
+1976-TELCO,Male,0,Yes,No,50,Yes,No,Fiber optic,No internet service,No,Yes,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),25.65,1296.67,0,High,Yes
+1977-TELCO,Male,0,No,Yes,65,Yes,No,No,Yes,No,No internet service,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),37.31,2446.85,2,Medium,No
+1978-TELCO,Male,0,Yes,No,32,Yes,Yes,Fiber optic,Yes,Yes,No,No,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),52.2,1678.66,2,Medium,Yes
+1979-TELCO,Male,0,No,No,36,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,Yes,No internet service,Month-to-month,No,Credit card (automatic),26.08,903.21,1,High,No
+1980-TELCO,Male,0,No,No,13,No,No phone service,No,No internet service,No internet service,Yes,No internet service,No,No internet service,Two year,No,Bank transfer (automatic),37.52,482.3,1,Medium,No
+1981-TELCO,Male,0,Yes,Yes,70,Yes,Yes,DSL,No,No internet service,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),109.83,7673.61,0,Low,Yes
+1982-TELCO,Male,0,No,No,58,Yes,No phone service,DSL,No,No internet service,No,No,Yes,No internet service,Two year,No,Credit card (automatic),20.19,1170.59,2,Medium,No
+1983-TELCO,Female,0,No,No,14,Yes,Yes,DSL,No internet service,Yes,No internet service,No,No,No internet service,Month-to-month,Yes,Electronic check,83.92,1211.91,0,Medium,Yes
+1984-TELCO,Male,0,No,No,37,No,No phone service,Fiber optic,No internet service,No,No,No internet service,No,No,One year,Yes,Electronic check,56.88,2132.15,2,Medium,No
+1985-TELCO,Male,0,No,No,68,Yes,Yes,No,No,No,No,Yes,Yes,No,Two year,Yes,Mailed check,85.85,5796.2,1,Medium,No
+1986-TELCO,Male,0,No,Yes,40,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,Yes,No,Yes,One year,No,Credit card (automatic),77.41,3135.43,1,High,No
+1987-TELCO,Male,0,Yes,No,59,Yes,No phone service,Fiber optic,No,Yes,No internet service,No,No,No internet service,One year,No,Mailed check,40.71,2399.07,1,Medium,No
+1988-TELCO,Male,0,Yes,No,16,Yes,No,DSL,No,Yes,Yes,No,No internet service,No,One year,Yes,Bank transfer (automatic),103.39,1678.63,1,Low,No
+1989-TELCO,Male,0,No,No,62,Yes,No,No,No,No internet service,No internet service,No internet service,No,No internet service,Two year,No,Electronic check,67.69,4160.78,1,Low,No
+1990-TELCO,Male,0,No,Yes,4,Yes,Yes,No,Yes,No internet service,Yes,No,Yes,No internet service,Two year,No,Credit card (automatic),100.91,420.71,2,High,Yes
+1991-TELCO,Male,0,Yes,No,45,No,No phone service,DSL,Yes,No internet service,Yes,No,No internet service,No,Month-to-month,No,Credit card (automatic),59.05,2630.88,2,Medium,No
+1992-TELCO,Male,0,No,No,28,Yes,No,Fiber optic,No internet service,No,No internet service,No internet service,Yes,No internet service,Two year,Yes,Credit card (automatic),117.21,3275.72,2,High,No
+1993-TELCO,Male,0,Yes,No,66,Yes,No phone service,DSL,No,No internet service,No internet service,No internet service,No,No,Month-to-month,No,Electronic check,95.68,6266.57,0,Medium,Yes
+1994-TELCO,Male,0,No,Yes,31,No,No,Fiber optic,Yes,No,Yes,No,No internet service,No,Month-to-month,Yes,Mailed check,115.33,3540.39,4,Medium,Yes
+1995-TELCO,Female,0,No,No,3,Yes,No phone service,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,Yes,Two year,No,Electronic check,69.94,169.03,3,Medium,Yes
+1996-TELCO,Female,0,No,Yes,8,Yes,Yes,DSL,No internet service,Yes,Yes,No,No internet service,Yes,Month-to-month,No,Mailed check,65.86,500.85,2,Medium,Yes
+1997-TELCO,Male,0,No,No,24,Yes,No phone service,Fiber optic,No internet service,No,No internet service,Yes,No internet service,Yes,Two year,Yes,Bank transfer (automatic),94.17,2220.08,2,Medium,No
+1998-TELCO,Male,0,No,Yes,15,Yes,No,DSL,No internet service,No,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),106.72,1619.99,0,Medium,Yes
+1999-TELCO,Female,1,No,No,43,Yes,Yes,Fiber optic,No internet service,No,Yes,Yes,No,No internet service,Month-to-month,No,Mailed check,115.15,4904.35,0,Medium,Yes
